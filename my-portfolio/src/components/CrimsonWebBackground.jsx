@@ -43,7 +43,7 @@ export const CrimsonWebBackground = () => {
   useEffect(() => {
     const generateNodes = () => {
       const numberOfNodes = Math.floor(
-        (window.innerWidth * window.innerHeight) / 7500
+        (window.innerWidth * window.innerHeight) / 50000
       );
 
       const newNodes = [];
