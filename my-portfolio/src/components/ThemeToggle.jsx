@@ -73,11 +73,11 @@ export const ThemeToggle = () => {
 
             </button>
 
-            {/* Theme Transition Animation */}
+            {/* THEME TRANSITION */}
             <AnimatePresence>
                 {isTransitioning && (
                     <>
-                        {/* Sol Üçgen - Diagonal sol yarı */}
+                        {/* LEFT TRIANGLE */}
                         <motion.div
                             className="fixed inset-0 bg-background z-200 pointer-events-none"
                             style={{
@@ -92,7 +92,7 @@ export const ThemeToggle = () => {
                             }}
                         />
                         
-                        {/* Sağ Üçgen - Diagonal sağ yarı */}
+                        {/* RIGHT TRIANGLE */}
                         <motion.div
                             className="fixed inset-0 bg-background z-200 pointer-events-none"
                             style={{
@@ -107,7 +107,7 @@ export const ThemeToggle = () => {
                             }}
                         />
                         
-                        {/* Kırmızı Diagonal Çizgi - Üçgenlerin ortak kenarı */}
+                        {/* RED DIAGONAL LINE */}
                         <motion.div
                             className="fixed inset-0 pointer-events-none z-201"
                             style={{

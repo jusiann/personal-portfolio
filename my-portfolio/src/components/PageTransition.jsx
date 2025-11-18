@@ -5,7 +5,7 @@ export const PageTransition = ({ children }) => {
         <>
             {children}
             
-            {/* Sol Üçgen - Diagonal sol yarı */}
+            {/* LEFT TRIANGLE */}
             <motion.div
                 className="fixed inset-0 bg-background z-100 pointer-events-none"
                 style={{
@@ -20,7 +20,7 @@ export const PageTransition = ({ children }) => {
                 }}
             />
             
-            {/* Sağ Üçgen - Diagonal sağ yarı */}
+            {/* RIGHT TRIANGLE */}
             <motion.div
                 className="fixed inset-0 bg-background z-100 pointer-events-none"
                 style={{
@@ -35,7 +35,7 @@ export const PageTransition = ({ children }) => {
                 }}
             />
             
-            {/* Kırmızı Diagonal Çizgi - Üçgenlerin ortak kenarı */}
+            {/* RED DIAGONAL LINE */}
             <motion.div
                 className="fixed inset-0 pointer-events-none z-101"
                 style={{
