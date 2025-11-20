@@ -12,10 +12,6 @@ export const Skills = () => {
                         bg-background 
                         text-foreground 
                         overflow-x-hidden">
-            {/* THEME TOGGLE */}
-            <ThemeToggle />
-            {/* LANGUAGE TOGGLE */}
-            <LanguageToggle />
             {/* BACKGROUND EFFECTS */}
             <CrimsonWebBackground />
 
