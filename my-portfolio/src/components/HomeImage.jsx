@@ -1,7 +1,8 @@
 export const HomeImage = ({ src, alt = "Profile" }) => {
     return (
         <div className="flex justify-center mb-8 animate-fade-in-delay-1">
-            {/* Dış halka - glow efekti */}
+            
+            { /* OUTER GLOW CIRCLE */ }
             <div 
                 className="
                     relative 
@@ -9,7 +10,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                     animate-pulse-subtle
                 "
             >
-                {/* Gradient border halka */}
+                {/* GRADIENT BORDER CIRCLE */}
                 <div 
                     className="
                         absolute 
@@ -26,7 +27,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                     "
                 />
                 
-                {/* Resim container */}
+                {/* IMAGE CONTAINER */}
                 <div 
                     className="
                         relative 
@@ -59,7 +60,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                     />
                 </div>
 
-                {/* İç glow */}
+                {/* INNER GLOW */}
                 <div 
                     className="
                         absolute 
