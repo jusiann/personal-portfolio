@@ -1,31 +1,16 @@
-import {ThemeToggle} from "../components/ThemeToggle";
-import {LanguageToggle} from "../components/LanguageToggle";
 import {CrimsonWebBackground} from "../components/CrimsonWebBackground";
 import {Navbar} from "../components/Navbar";
 import {PageTransition} from "../components/PageTransition";
+import {ContactCard} from "../components/ContactCard";
 
 export const Contact = () => {
     return (
         <PageTransition>
-        <div className="
-                        min-h-screen 
-                        bg-background 
-                        text-foreground 
-                        overflow-x-hidden">
-            {/* BACKGROUND EFFECTS */}
-            <CrimsonWebBackground />
-
-            {/* NAVBAR */}
-            <Navbar />
-            
-            {/* MAIN CONTENT */}
-            <div className="container pt-32">
-                <h1 className="text-4xl font-bold text-primary">Contact</h1>
-                {/* Contact content buraya gelecek */}
+            <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+                <CrimsonWebBackground />
+                <Navbar />
+                <ContactCard />
             </div>
-
-            {/* FOOTER */}
-        </div>
         </PageTransition>
     );
 };

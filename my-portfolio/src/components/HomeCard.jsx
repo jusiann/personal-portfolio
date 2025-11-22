@@ -7,6 +7,8 @@ export const HomeCard = () => {
 
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex items-center justify-center pt-32 pb-8">
+            
+            {/* CARD CONTAINER */}
             <div className="flex items-center gap-12 w-full max-w-7xl">
                 <div 
                     className="
@@ -25,59 +27,66 @@ export const HomeCard = () => {
                         hover:scale-[1.01]
                     "
                 >
-                <div className="relative z-10">
-                    <div className="md:hidden mb-8">
-                        <HomeImage 
-                            src="/src/assets/images/profile_photo.png" 
-                            alt={`${t('profile_name')} ${t('profile_surname')}`}
-                        />
-                    </div>
 
-                    <div className="text-center md:text-left mb-6">
-                        <h1 className="
-                            text-4xl 
-                            md:text-5xl 
-                            font-heading 
-                            font-bold 
-                            text-foreground
-                            mb-2
-                            tracking-tight
-                        ">
-                            {t('profile_name')}{' '}
-                            <span className="text-primary">
-                                {t('profile_surname')}
-                            </span>
-                        </h1>
-                        <p className="
-                            text-lg 
-                            md:text-xl 
-                            text-foreground/60 
-                            font-code
-                        ">
-                            {t('hero_subtitle')}
-                        </p>
-                    </div>
+                    {/* CONTENT */}
+                    <div className="relative z-10">
+                        
+                        {/* PROFILE IMAGE FOR MOBILE */}
+                        <div className="md:hidden mb-8">
+                            <HomeImage 
+                                src="/src/assets/images/profile_photo.png" 
+                                alt={`${t('profile_name')} ${t('profile_surname')}`}
+                            />
+                        </div>
 
-                    <div className="
-                        text-center
-                        md:text-left 
-                        mb-8 
-                        max-w-2xl
-                    ">
-                        <p className="
-                            text-base 
-                            md:text-lg 
-                            text-foreground/80 
-                            leading-relaxed
-                        ">
-                            {t('profile_tagline')}
-                        </p>
-                    </div>
+                        {/* NAME SURNAME TITLE */}
+                        <div className="text-center md:text-left mb-6">
+                            <h1 className="
+                                text-4xl 
+                                md:text-5xl 
+                                font-heading 
+                                font-bold 
+                                text-foreground
+                                mb-2
+                                tracking-tight
+                            ">
+                                {t('profile_name')}{' '}
+                                <span className="text-primary">
+                                    {t('profile_surname')}
+                                </span>
+                            </h1>
+                            <p className="
+                                text-lg 
+                                md:text-xl 
+                                text-foreground/60 
+                                font-code
+                            ">
+                                {t('hero_subtitle')}
+                            </p>
+                        </div>
 
-                    <SocialLinks />
+                        {/* DESCRIPTION */}
+                        <div className="
+                            text-center
+                            md:text-left 
+                            mb-8 
+                            max-w-2xl
+                        ">
+                            <p className="
+                                text-base 
+                                md:text-lg 
+                                text-foreground/80 
+                                leading-relaxed
+                            ">
+                                {t('profile_tagline')}
+                            </p>
+                        </div>
+
+                        <SocialLinks />
+                    </div>
                 </div>
-            </div>
 
+                {/* PROFILE IMAGE FOR DESKTOP */}
                 <div className="hidden md:block">
                     <HomeImage 
                         src="/src/assets/images/profile_photo.png" 
@@ -85,6 +94,7 @@ export const HomeCard = () => {
                     />
                 </div>
 
+                {/* GLOW EFFECT FOR CARD */}
                 <div 
                     className="
                         absolute 
@@ -94,7 +104,7 @@ export const HomeCard = () => {
                         -z-10 
                         opacity-50
                         animate-pulse-subtle
-                    "
+                        " 
                 />
             </div>
         </div>

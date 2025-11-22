@@ -43,6 +43,8 @@ export const Navbar = () => {
       )}
     >
       <div className="w-[90%] mx-auto flex items-center justify-between h-8">
+        
+        {/* HERO LINK AND TOGGLES */}
         <div className="flex items-center gap-6">
           <a
             className="text-xl font-heading font-bold text-primary flex items-center"
@@ -60,6 +62,7 @@ export const Navbar = () => {
           </div>
         </div>
 
+        {/* NAVIGATION LINKS */}
         <div className="hidden md:flex items-center space-x-4">
           {
             navItems.map((item, key) => (
@@ -86,6 +89,8 @@ export const Navbar = () => {
           ))}
         </div>
 
+
+        {/* MOBILE MENU BUTTON */}
         <button
           onClick={() => setIsMenuOpen((prev) => !prev)}
           className="md:hidden p-2 text-foreground z-50 hover:text-primary transition-colors duration-300"
@@ -94,6 +99,7 @@ export const Navbar = () => {
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
 
+        {/* MOBILE NAVIGATION */}
         <div
           className={cn(
             "fixed inset-0 bg-background/95 backdrop-blur-md z-40 flex flex-col items-center justify-center",
@@ -103,6 +109,8 @@ export const Navbar = () => {
               : "opacity-0 pointer-events-none"
           )}
         >
+
+          {/* MOBILE NAVIGATION LINKS */}
           <div className="flex flex-col space-y-8 text-xl">
             {
               navItems.map((item, key) => (

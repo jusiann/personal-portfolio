@@ -26,6 +26,7 @@ export const translations = {
         birth_date: 'Doğum Tarihi',
         position: 'Pozisyon',
         location: 'Konum',
+        location_city: 'İstanbul / Türkiye',
         email: 'E-posta',
         phone: 'Telefon',
         current_position: 'Backend Geliştirme ve Teknik Destek',
@@ -40,7 +41,7 @@ export const translations = {
         
         // Experience
         experience_yapiradar_title: 'Backend Teknik Destek',
-        experience_yapiradar_company: 'Yapıradar A.Ş.',
+        experience_yapiradar_company: 'YAPIRADAR A.Ş.',
         experience_yapiradar_description: 'Backend geliştirme süreçlerinde aktif olarak çalışıyor, teknik destek sağlıyor, hata ayıklama ve sistem bakımı yapıyorum.',
         experience_desktop_title: 'Masaüstü Uygulaması Geliştirme',
         experience_desktop_description: 'JavaFX kullanarak masaüstü uygulaması geliştirdim. Bu süreçte arayüz tasarımı, kullanıcı etkileşimi ve temel işlevselliklerin uygulanması konularında deneyim kazandım.',
@@ -63,9 +64,30 @@ export const translations = {
         view_demo: 'Demo',
         view_code: 'Kod',
         
+        // Project Data
+        project_parkour_name: 'Parkour Shooter Game',
+        project_parkour_description: '',
+        project_endless_name: 'Endless Survival Game',
+        project_endless_description: '',
+        project_myhabits_name: 'MyHabits Desktop App',
+        project_myhabits_description: '',
+        project_chatting_name: 'Chatting App',
+        project_chatting_description: '',
+        project_habits_mobile_name: 'Habits Mobile App',
+        project_habits_mobile_description: '',
+        
         // Contact section
         contact_title: 'İletişim',
+        contact_subtitle: 'Benimle iletişime geçin',
         contact_description: 'Benimle iletişime geçin',
+        contact_first_name: 'Ad',
+        contact_first_name_placeholder: 'Adınız',
+        contact_last_name: 'Soyad',
+        contact_last_name_placeholder: 'Soyadınız',
+        contact_subject: 'Konu',
+        contact_message: 'Mesajınız',
+        contact_message_placeholder: 'Mesajınızı buraya yazın...',
+        contact_submit: 'Gönder',
         send_message: 'Mesaj Gönder',
         
         // Resume section
@@ -112,6 +134,7 @@ export const translations = {
         birth_date: 'Birth Date',
         position: 'Position',
         location: 'Location',
+        location_city: 'Istanbul / Turkey',
         email: 'Email',
         phone: 'Phone',
         current_position: 'Backend Development and Technical Support',
@@ -126,7 +149,7 @@ export const translations = {
         
         // Experience
         experience_yapiradar_title: 'Backend Technical Support',
-        experience_yapiradar_company: 'Yapiradar Inc.',
+        experience_yapiradar_company: 'YAPIRADAR INC.',
         experience_yapiradar_description: 'Actively working on backend development processes, providing technical support, debugging and performing system maintenance.',
         experience_desktop_title: 'Desktop Application Development',
         experience_desktop_description: 'Developed desktop application using JavaFX. Gained experience in interface design, user interaction and implementation of basic functionalities during this process.',
@@ -149,9 +172,30 @@ export const translations = {
         view_demo: 'Demo',
         view_code: 'Code',
         
+        // Project Data
+        project_parkour_name: 'Parkour Shooter Game',
+        project_parkour_description: '',
+        project_endless_name: 'Endless Survival Game',
+        project_endless_description: '',
+        project_myhabits_name: 'MyHabits Desktop App',
+        project_myhabits_description: '',
+        project_chatting_name: 'Chatting App',
+        project_chatting_description: '',
+        project_habits_mobile_name: 'Habits Mobile App',
+        project_habits_mobile_description: '',
+        
         // Contact section
         contact_title: 'Contact',
+        contact_subtitle: 'Get in touch with me',
         contact_description: 'Get in touch with me',
+        contact_first_name: 'First Name',
+        contact_first_name_placeholder: 'Your first name',
+        contact_last_name: 'Last Name',
+        contact_last_name_placeholder: 'Your last name',
+        contact_subject: 'Subject',
+        contact_message: 'Your Message',
+        contact_message_placeholder: 'Write your message here...',
+        contact_submit: 'Send',
         send_message: 'Send Message',
         
         // Resume section
