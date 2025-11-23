@@ -15,7 +15,7 @@ export const Contact = () => {
                 flex 
                 flex-col
             ">
-                
+
                 {/* BACKGROUND EFFECTS */}
                 <CrimsonWebBackground />
 
@@ -23,7 +23,7 @@ export const Contact = () => {
                 <Navbar />
 
                 {/* MAIN CONTENT */}
-                <HomeCard />
+                <ContactCard />
 
                 {/* FOOTER */}
                 <Footer />
