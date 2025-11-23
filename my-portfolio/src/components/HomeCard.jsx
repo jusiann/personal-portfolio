@@ -34,7 +34,7 @@ export const HomeCard = () => {
                         {/* PROFILE IMAGE FOR MOBILE */}
                         <div className="md:hidden mb-8">
                             <HomeImage
-                                src="/src/assets/images/profile_photo.png"
+                                src="/assets/images/profile_photo.png"
                                 alt={`${translate('profile_name')} ${translate('profile_surname')}`}
                             />
                         </div>
@@ -90,7 +90,7 @@ export const HomeCard = () => {
                 {/* PROFILE IMAGE FOR DESKTOP */}
                 <div className="hidden md:block">
                     <HomeImage
-                        src="/src/assets/images/profile_photo.png"
+                        src="/assets/images/profile_photo.png"
                         alt={`${translate('profile_name')} ${translate('profile_surname')}`}
                     />
                 </div>
