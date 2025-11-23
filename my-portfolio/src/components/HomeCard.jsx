@@ -1,16 +1,16 @@
-import {HomeImage} from "./HomeImage";
-import {SocialLinks} from "./SocialLinks";
-import {useLanguage} from "../lib/utils";
+import {HomeImage} from './HomeImage';
+import {SocialLinks} from './SocialLinks';
+import {useLanguage} from '../lib/utils';
 
 export const HomeCard = () => {
-    const {t} = useLanguage();
+    const {translate} = useLanguage();
 
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex items-center justify-center pt-32 pb-8">
-            
+
             {/* CARD CONTAINER */}
             <div className="flex items-center gap-12 w-full max-w-7xl">
-                <div 
+                <div
                     className="
                         relative 
                         flex-1
@@ -30,12 +30,12 @@ export const HomeCard = () => {
 
                     {/* CONTENT */}
                     <div className="relative z-10">
-                        
+
                         {/* PROFILE IMAGE FOR MOBILE */}
                         <div className="md:hidden mb-8">
-                            <HomeImage 
-                                src="/src/assets/images/profile_photo.png" 
-                                alt={`${t('profile_name')} ${t('profile_surname')}`}
+                            <HomeImage
+                                src="/src/assets/images/profile_photo.png"
+                                alt={`${translate('profile_name')} ${translate('profile_surname')}`}
                             />
                         </div>
 
@@ -50,9 +50,9 @@ export const HomeCard = () => {
                                 mb-2
                                 tracking-tight
                             ">
-                                {t('profile_name')}{' '}
+                                {translate('profile_name')}{' '}
                                 <span className="text-primary">
-                                    {t('profile_surname')}
+                                    {translate('profile_surname')}
                                 </span>
                             </h1>
                             <p className="
@@ -61,7 +61,7 @@ export const HomeCard = () => {
                                 text-foreground/60 
                                 font-code
                             ">
-                                {t('hero_subtitle')}
+                                {translate('hero_subtitle')}
                             </p>
                         </div>
 
@@ -77,8 +77,9 @@ export const HomeCard = () => {
                                 md:text-lg 
                                 text-foreground/80 
                                 leading-relaxed
+                                text-justify
                             ">
-                                {t('profile_tagline')}
+                                {translate('profile_tagline')}
                             </p>
                         </div>
 
@@ -88,14 +89,14 @@ export const HomeCard = () => {
 
                 {/* PROFILE IMAGE FOR DESKTOP */}
                 <div className="hidden md:block">
-                    <HomeImage 
-                        src="/src/assets/images/profile_photo.png" 
-                        alt={`${t('profile_name')} ${t('profile_surname')}`}
+                    <HomeImage
+                        src="/src/assets/images/profile_photo.png"
+                        alt={`${translate('profile_name')} ${translate('profile_surname')}`}
                     />
                 </div>
 
                 {/* GLOW EFFECT FOR CARD */}
-                <div 
+                <div
                     className="
                         absolute 
                         -inset-4 
@@ -104,8 +105,7 @@ export const HomeCard = () => {
                         -z-10 
                         opacity-50
                         animate-pulse-subtle
-                        " 
-                />
+                "/>
             </div>
         </div>
     );

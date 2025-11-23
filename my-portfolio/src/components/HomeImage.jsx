@@ -8,8 +8,8 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                     relative 
                     group
                     animate-pulse-subtle
-                "
-            >
+            ">
+                
                 {/* GRADIENT BORDER CIRCLE */}
                 <div 
                     className="
@@ -24,8 +24,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                         group-hover:blur-lg 
                         transition-all 
                         duration-300
-                    "
-                />
+                "/>
                 
                 {/* IMAGE CONTAINER */}
                 <div 
@@ -43,8 +42,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                         group-hover:scale-105
                         transition-transform
                         duration-300
-                    "
-                >
+                ">
                     <img 
                         src={src} 
                         alt={alt}
@@ -56,8 +54,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                             group-hover:brightness-110
                             transition-all
                             duration-300
-                        "
-                    />
+                    "/>
                 </div>
 
                 {/* INNER GLOW */}
@@ -68,8 +65,7 @@ export const HomeImage = ({ src, alt = "Profile" }) => {
                         rounded-full 
                         shadow-[inset_0_0_20px_rgba(220,38,38,0.2)]
                         pointer-events-none
-                    "
-                />
+                "/>
             </div>
         </div>
     );

@@ -1,22 +1,22 @@
-import { cn } from "../lib/utils";
-import { Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
-import { useLocation, Link } from "react-router-dom";
-import { translations } from "../lib/translations";
-import { ThemeToggle } from "./ThemeToggle";
-import { LanguageToggle } from "./LanguageToggle";
+import {cn} from '../lib/utils';
+import {Menu, X} from 'lucide-react';
+import {useEffect, useState} from 'react';
+import {useLocation, Link} from 'react-router-dom';
+import {translations} from '../lib/translations';
+import {ThemeToggle} from './ThemeToggle';
+import {LanguageToggle} from './LanguageToggle';
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
-  const lang = location.pathname.startsWith('/en') ? 'en' : 'tr';
+  const lang = location.pathname.startsWith("/en") ? "en" : "tr";
 
   const navItems = [
-    { name: translations[lang].home, href: `/${lang}` },
-    { name: translations[lang].resume, href: `/${lang}/resume` },
-    { name: translations[lang].projects, href: `/${lang}/projects` },
-    { name: translations[lang].contact, href: `/${lang}/contact` },
+    {name: translations[lang].home, href: `/${lang}`},
+    {name: translations[lang].resume, href: `/${lang}/resume`},
+    {name: translations[lang].projects, href: `/${lang}/projects`},
+    {name: translations[lang].contact, href: `/${lang}/contact`},
   ];
 
   const isActiveRoute = (href) => {
@@ -90,7 +90,7 @@ export const Navbar = () => {
 
         {/* MOBILE MENU BUTTON */}
         <button
-          onClick={() => setIsMenuOpen((prev) => !prev)}
+          onClick={() => setIsMenuOpen((previous) => !previous)}
           className="md:hidden p-2 text-foreground z-50 hover:text-primary transition-colors duration-300"
           aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
         >

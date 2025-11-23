@@ -1,9 +1,9 @@
-import { useState } from "react";
-import { useLanguage } from "../lib/utils";
-import { FiUser, FiMail, FiMessageSquare, FiBookmark } from "react-icons/fi";
+import {useState} from 'react';
+import {useLanguage} from '../lib/utils';
+import {FiUser, FiMail, FiMessageSquare, FiBookmark} from 'react-icons/fi';
 
 export const ContactCard = () => {
-    const { t } = useLanguage();
+    const {translate} = useLanguage();
     const [formData, setFormData] = useState({
         firstName: "",
         lastName: "",
@@ -12,29 +12,28 @@ export const ContactCard = () => {
     });
 
     const subjects = [
-        { value: "backend", label: "Backend Development" },
-        { value: "frontend", label: "Frontend Development" },
-        { value: "web-design", label: "Web Design / UI UX" },
-        { value: "mobile-app", label: "Desktop/Mobile App" }
+        {value: "backend", label: "Backend Development"},
+        {value: "frontend", label: "Frontend Development"},
+        {value: "web-design", label: "Web Design / UI UX"},
+        {value: "mobile-app", label: "Desktop/Mobile App"}
     ];
 
-    const handleChange = (e) => {
-        const { name, value } = e.target;
-        setFormData(prev => ({ ...prev, [name]: value }));
+    const handleChange = (event) => {
+        const {name, value} = event.target;
+        setFormData(previous => ({...previous, [name]: value}));
     };
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-
+    const handleSubmit = (event) => {
+        event.preventDefault();
         const subject = subjects.find(s => s.value === formData.subject)?.label || formData.subject;
-        const mailtoLink = `mailto:adilefe257@gmail.com?subject=${encodeURIComponent("Contact from " + formData.firstName + " " + formData.lastName + " - " + subject)}&body=${encodeURIComponent(formData.message)}`;
-
-        window.location.href = mailtoLink;
+        const mailToLink = `mailto:adilefe257@gmail.com?subject=${encodeURIComponent("Contact from " + formData.firstName + " " + formData.lastName + " - " + subject)}&body=${encodeURIComponent(formData.message)}`;
+        window.location.href = mailToLink;
     };
 
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex items-center justify-center pt-32 pb-8">
 
+            {/* CONTACT CARD */}
             <div className="flex items-center justify-center w-full max-w-4xl">
                 <div
                     className="
@@ -64,23 +63,26 @@ export const ContactCard = () => {
                                 mb-3
                                 tracking-tight
                             ">
-                                {t('contact_title')}
+                                {translate('contact_title')}
                             </h2>
                             <p className="
                                 text-base 
                                 md:text-lg 
                                 text-foreground/60
                             ">
-                                {t('contact_subtitle')}
+                                {translate('contact_subtitle')}
                             </p>
                         </div>
 
+                        {/* CONTACT FORM */}
                         <form onSubmit={handleSubmit} className="space-y-6">
                             <div className="grid md:grid-cols-2 gap-6">
+
+                                {/* FIRST NAME */}
                                 <div className="space-y-2">
                                     <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                         <FiUser className="text-primary" />
-                                        {t('contact_first_name')}
+                                        {translate('contact_first_name')}
                                     </label>
                                     <input
                                         type="text"
@@ -105,14 +107,15 @@ export const ContactCard = () => {
                                             focus:ring-primary/20
                                             transition-all
                                         "
-                                        placeholder={t('contact_first_name_placeholder')}
+                                        placeholder={translate('contact_first_name_placeholder')}
                                     />
                                 </div>
 
+                                {/* LAST NAME */}
                                 <div className="space-y-2">
                                     <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                         <FiUser className="text-primary" />
-                                        {t('contact_last_name')}
+                                        {translate('contact_last_name')}
                                     </label>
                                     <input
                                         type="text"
@@ -137,15 +140,16 @@ export const ContactCard = () => {
                                             focus:ring-primary/20
                                             transition-all
                                         "
-                                        placeholder={t('contact_last_name_placeholder')}
+                                        placeholder={translate('contact_last_name_placeholder')}
                                     />
                                 </div>
                             </div>
 
+                            {/* SUBJECT */}
                             <div className="space-y-2">
                                 <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                     <FiBookmark className="text-primary" />
-                                    {t('contact_subject')}
+                                    {translate('contact_subject')}
                                 </label>
                                 <select
                                     name="subject"
@@ -178,18 +182,20 @@ export const ContactCard = () => {
                                         appearance-none
                                     "
                                 >
-                                    {subjects.map((subj) => (
-                                        <option key={subj.value} value={subj.value}>
-                                            {subj.label}
-                                        </option>
+                                    {
+                                        subjects.map((subject) => (
+                                            <option key={subject.value} value={subject.value}>
+                                                {subject.label}
+                                            </option>
                                     ))}
                                 </select>
                             </div>
 
+                            {/* MESSAGE */}
                             <div className="space-y-2">
                                 <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                     <FiMessageSquare className="text-primary" />
-                                    {t('contact_message')}
+                                    {translate('contact_message')}
                                 </label>
                                 <textarea
                                     name="message"
@@ -215,10 +221,12 @@ export const ContactCard = () => {
                                         transition-all
                                         resize-none
                                     "
-                                    placeholder={t('contact_message_placeholder')}
+                                    placeholder={translate('contact_message_placeholder')}
                                 />
                             </div>
 
+
+                            {/* SUBMIT BUTTON */}
                             <button
                                 type="submit"
                                 className="
@@ -244,7 +252,7 @@ export const ContactCard = () => {
                             >
                                 <span className="flex items-center justify-center gap-2">
                                     <FiMail />
-                                    {t('contact_submit')}
+                                    {translate('contact_submit')}
                                 </span>
                             </button>
                         </form>
