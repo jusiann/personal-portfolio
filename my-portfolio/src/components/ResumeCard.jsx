@@ -1,23 +1,24 @@
-import { useState } from "react";
-import { useLanguage } from "../lib/utils";
-import { cn } from "../lib/utils";
-import { 
+import {useState} from 'react';
+import {useLanguage} from '../lib/utils';
+import {cn} from '../lib/utils';
+import {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
     SiCplusplus, SiPython, SiPostgresql, SiMongodb, SiMysql, SiNodedotjs, SiExpress,
     SiGit, SiFigma, SiPostman, SiBlender, SiUnity, SiJsonwebtokens, SiNpm, SiJira, SiEslint,
 } from 'react-icons/si';
-import { FaJava } from 'react-icons/fa';
-import { VscVscode } from 'react-icons/vsc';
+import {FaJava} from 'react-icons/fa';
+import {VscVscode} from 'react-icons/vsc';
+import {FiMail, FiPhone, FiUser, FiCalendar, FiBriefcase, FiMapPin, FiGlobe} from 'react-icons/fi';
 
 export const ResumeCard = () => {
-    const { t } = useLanguage();
+    const {translate} = useLanguage();
     const [activeTab, setActiveTab] = useState('about');
 
     const tabs = [
-        { id: 'about', label: t('resume_about_title') },
-        { id: 'education', label: t('resume_education_title') },
-        { id: 'experience', label: t('resume_experience_title') },
-        { id: 'skills', label: t('resume_skills_title') },
+        {id: 'about', label: translate('resume_about_title')},
+        {id: 'education', label: translate('resume_education_title')},
+        {id: 'experience', label: translate('resume_experience_title')},
+        {id: 'skills', label: translate('resume_skills_title')},
     ];
 
     const renderContent = () => {
@@ -26,42 +27,42 @@ export const ResumeCard = () => {
                 return (
                     <div>
                         <h3 className="text-2xl font-heading font-bold text-foreground mb-4">
-                            {t('resume_about_title')}
+                            {translate('resume_about_title')}
                         </h3>
-                        <p className="text-foreground/80 leading-relaxed text-lg mb-8">
-                            {t('profile_about_text')}
+                        <p className="text-foreground/80 leading-relaxed text-lg mb-8 text-justify">
+                            {translate('profile_about_text')}
                         </p>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                             <div className="space-y-3">
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('full_name')}:</span>
-                                    <span className="text-foreground/80 text-sm">{t('profile_name')} {t('profile_surname')}</span>
+                                    <FiUser className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('profile_name')} {translate('profile_surname')}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('birth_date')}:</span>
-                                    <span className="text-foreground/80 text-sm">7 {t('february')} 2004</span>
+                                    <FiCalendar className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('birth_day')} {translate('february')} {translate('birth_year')}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('position')}:</span>
-                                    <span className="text-foreground/80 text-sm">{t('current_position')}</span>
+                                    <FiBriefcase className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('current_position')}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('location')}:</span>
-                                    <span className="text-foreground/80 text-sm">Kartal / İstanbul</span>
+                                    <FiMapPin className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('location_city')}</span>
                                 </div>
                             </div>
                             <div className="space-y-3">
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('email')}:</span>
-                                    <span className="text-foreground/80 text-sm">adilefe257@gmail.com</span>
+                                    <FiMail className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('email_address')}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('phone')}:</span>
-                                    <span className="text-foreground/80 text-sm">+90 545 676 43 24</span>
+                                    <FiPhone className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('phone_number')}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
-                                    <span className="text-primary font-semibold text-sm w-[110px] shrink-0">{t('language_label')}:</span>
-                                    <span className="text-foreground/80 text-sm">{t('turkish')} ({t('native')}), {t('english')} (B1)</span>
+                                    <FiGlobe className="text-primary mt-0.5 shrink-0" />
+                                    <span className="text-foreground/80 text-sm">{translate('turkish')} ({translate('native')}), {translate('english')} ({translate('english_level')})</span>
                                 </div>
                             </div>
                         </div>
@@ -71,29 +72,29 @@ export const ResumeCard = () => {
                 return (
                     <div>
                         <h3 className="text-2xl font-heading font-bold text-foreground mb-6">
-                            {t('resume_education_title')}
+                            {translate('resume_education_title')}
                         </h3>
                         <div className="space-y-4">
                             <div className="border-l-4 border-primary pl-4">
                                 <h4 className="text-lg font-semibold text-foreground">
-                                    {t('education_university_degree')}
+                                    {translate('education_university_degree')}
                                 </h4>
                                 <p className="text-primary font-medium">
-                                    {t('education_university_name')}
+                                    {translate('education_university_name')}
                                 </p>
                                 <p className="text-sm text-foreground/60">
-                                    2023 - {t('present')}
+                                    {translate('education_university_start')} - {translate('present')}
                                 </p>
                             </div>
                             <div className="border-l-4 border-primary/50 pl-4">
                                 <h4 className="text-lg font-semibold text-foreground">
-                                    {t('education_highschool_degree')}
+                                    {translate('education_highschool_degree')}
                                 </h4>
                                 <p className="text-primary/80 font-medium">
-                                    {t('education_highschool_name')}
+                                    {translate('education_highschool_name')}
                                 </p>
                                 <p className="text-sm text-foreground/60">
-                                    2018 - 2022
+                                    {translate('education_highschool_start')} - {translate('education_highschool_end')}
                                 </p>
                             </div>
                         </div>
@@ -103,21 +104,21 @@ export const ResumeCard = () => {
                 return (
                     <div>
                         <h3 className="text-2xl font-heading font-bold text-foreground mb-6">
-                            {t('resume_experience_title')}
+                            {translate('resume_experience_title')}
                         </h3>
                         <div className="space-y-6">
                             <div className="border-l-4 border-primary pl-4">
                                 <h4 className="text-lg font-semibold text-foreground">
-                                    {t('experience_yapiradar_title')}
+                                    {translate('experience_yapiradar_title')}
                                 </h4>
                                 <p className="text-primary font-medium">
-                                    {t('experience_yapiradar_company')}
+                                    {translate('experience_yapiradar_company')}
                                 </p>
                                 <p className="text-sm text-foreground/60 mb-2">
-                                    2024 - {t('present')}
+                                    {translate('experience_yapiradar_start')} - {translate('present')}
                                 </p>
                                 <p className="text-sm text-foreground/70">
-                                    {t('experience_yapiradar_description')}
+                                    {translate('experience_yapiradar_description')}
                                 </p>
                             </div>
                         </div>
@@ -126,56 +127,56 @@ export const ResumeCard = () => {
             case 'skills': {
                 const skillsData = {
                     frontend: [
-                        { name: 'HTML5', icon: SiHtml5 },
-                        { name: 'CSS3', icon: SiCss3 },
-                        { name: 'JavaScript', icon: SiJavascript },
-                        { name: 'React', icon: SiReact },
-                        { name: 'Bootstrap', icon: SiBootstrap },
-                        { name: 'Tailwind CSS', icon: SiTailwindcss },
+                        {name: 'HTML5', icon: SiHtml5},
+                        {name: 'CSS3', icon: SiCss3},
+                        {name: 'JavaScript', icon: SiJavascript},
+                        {name: 'React', icon: SiReact},
+                        {name: 'Bootstrap', icon: SiBootstrap},
+                        {name: 'Tailwind CSS', icon: SiTailwindcss},
                     ],
                     backend: [
-                        { name: 'C++', icon: SiCplusplus },
-                        { name: 'Java', icon: FaJava },
-                        { name: 'Python', icon: SiPython },
-                        { name: 'Node.js', icon: SiNodedotjs },
-                        { name: 'Express', icon: SiExpress },
-                        { name: 'PostgreSQL', icon: SiPostgresql },
-                        { name: 'MongoDB', icon: SiMongodb },
-                        { name: 'MySQL', icon: SiMysql },
+                        {name: 'C++', icon: SiCplusplus},
+                        {name: 'Java', icon: FaJava},
+                        {name: 'Python', icon: SiPython},
+                        {name: 'Node.js', icon: SiNodedotjs},
+                        {name: 'Express', icon: SiExpress},
+                        {name: 'PostgreSQL', icon: SiPostgresql},
+                        {name: 'MongoDB', icon: SiMongodb},
+                        {name: 'MySQL', icon: SiMysql},
                     ],
                     tools: [
-                        { name: 'Git', icon: SiGit },
-                        { name: 'VS Code', icon: VscVscode },
-                        { name: 'Postman', icon: SiPostman },
-                        { name: 'JWT', icon: SiJsonwebtokens },
-                        { name: 'NPM', icon: SiNpm },
-                        { name: 'Jira', icon: SiJira },
-                        { name: 'ESLint', icon: SiEslint },
-                        { name: 'Blender', icon: SiBlender },
-                        { name: 'Unity', icon: SiUnity },
+                        {name: 'Git', icon: SiGit},
+                        {name: 'VS Code', icon: VscVscode},
+                        {name: 'Postman', icon: SiPostman},
+                        {name: 'JWT', icon: SiJsonwebtokens},
+                        {name: 'NPM', icon: SiNpm},
+                        {name: 'Jira', icon: SiJira},
+                        {name: 'ESLint', icon: SiEslint},
+                        {name: 'Blender', icon: SiBlender},
+                        {name: 'Unity', icon: SiUnity},
                     ]
-                };
+               };
 
                 return (
                     <div>
                         <h3 className="text-2xl font-heading font-bold text-foreground mb-6">
-                            {t('resume_skills_title')}
+                            {translate('resume_skills_title')}
                         </h3>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div>
                                 <h4 className="text-lg font-semibold text-primary mb-3">
-                                    {t('resume_skills_frontend')}
+                                    {translate('resume_skills_frontend')}
                                 </h4>
                                 <div className="flex flex-wrap gap-3">
                                     {skillsData.frontend.map(skill => (
-                                        <div 
-                                            key={skill.name} 
+                                        <div
+                                            key={skill.name}
                                             className="relative group"
                                         >
-                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110 cursor-pointer text-foreground/70 hover:text-primary">
+                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-colors duration-200 md:hover:scale-110 md:transition-transform cursor-pointer text-foreground/70 hover:text-primary">
                                                 <skill.icon className="w-7 h-7" />
                                             </div>
-                                            <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/90 backdrop-blur-sm text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20">
+                                            <div className="hidden md:block absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/95 text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20 shadow-lg">
                                                 {skill.name}
                                             </div>
                                         </div>
@@ -184,18 +185,18 @@ export const ResumeCard = () => {
                             </div>
                             <div>
                                 <h4 className="text-lg font-semibold text-primary mb-3">
-                                    {t('resume_skills_backend')}
+                                    {translate('resume_skills_backend')}
                                 </h4>
                                 <div className="flex flex-wrap gap-3">
                                     {skillsData.backend.map(skill => (
-                                        <div 
-                                            key={skill.name} 
+                                        <div
+                                            key={skill.name}
                                             className="relative group"
                                         >
-                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110 cursor-pointer text-foreground/70 hover:text-primary">
+                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-colors duration-200 md:hover:scale-110 md:transition-transform cursor-pointer text-foreground/70 hover:text-primary">
                                                 <skill.icon className="w-7 h-7" />
                                             </div>
-                                            <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/90 backdrop-blur-sm text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20">
+                                            <div className="hidden md:block absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/95 text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20 shadow-lg">
                                                 {skill.name}
                                             </div>
                                         </div>
@@ -204,18 +205,18 @@ export const ResumeCard = () => {
                             </div>
                             <div>
                                 <h4 className="text-lg font-semibold text-primary mb-3">
-                                    {t('resume_skills_tools')}
+                                    {translate('resume_skills_tools')}
                                 </h4>
                                 <div className="flex flex-wrap gap-3">
                                     {skillsData.tools.map(skill => (
-                                        <div 
-                                            key={skill.name} 
+                                        <div
+                                            key={skill.name}
                                             className="relative group"
                                         >
-                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110 cursor-pointer text-foreground/70 hover:text-primary">
+                                            <div className="w-12 h-12 bg-primary/10 hover:bg-primary/20 rounded-lg flex items-center justify-center transition-colors duration-200 md:hover:scale-110 md:transition-transform cursor-pointer text-foreground/70 hover:text-primary">
                                                 <skill.icon className="w-7 h-7" />
                                             </div>
-                                            <div className="absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/90 backdrop-blur-sm text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20">
+                                            <div className="hidden md:block absolute -top-10 left-1/2 transform -translate-x-1/2 bg-background/95 text-foreground text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none whitespace-nowrap border border-primary/20 shadow-lg">
                                                 {skill.name}
                                             </div>
                                         </div>
@@ -225,11 +226,11 @@ export const ResumeCard = () => {
                         </div>
                     </div>
                 );
-            }
+           }
             default:
                 return null;
-        }
-    };
+       }
+   };
 
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex flex-col items-center justify-center pt-32 pb-8">
@@ -255,7 +256,7 @@ export const ResumeCard = () => {
                 </div>
 
                 {/* Card */}
-                <div 
+                <div
                     className="
                         relative 
                         bg-card/10 
@@ -277,7 +278,7 @@ export const ResumeCard = () => {
                 </div>
 
                 {/* Glow Effect */}
-                <div 
+                <div
                     className="
                         absolute 
                         -inset-4 

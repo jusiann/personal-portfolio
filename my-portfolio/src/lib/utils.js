@@ -11,9 +11,9 @@ export const useLanguage = () => {
     const location = useLocation();
     const currentLang = location.pathname.startsWith('/tr') ? 'tr' : 'en';
     
-    const t = (key) => {
+    const translate = (key) => {
         return translations[currentLang][key] || key;
     };
     
-    return { lang: currentLang, t };
+    return {lang: currentLang, translate, t: translate};
 };

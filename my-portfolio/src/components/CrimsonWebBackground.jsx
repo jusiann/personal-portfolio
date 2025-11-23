@@ -80,8 +80,8 @@ export const CrimsonWebBackground = () => {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setNodes((prevNodes) => {
-        const newNodes = prevNodes.map((node) => {
+      setNodes((previousNodes) => {
+        const newNodes = previousNodes.map((node) => {
           let newX = node.x + node.speedX;
           let newY = node.y + node.speedY;
           let newSpeedX = node.speedX;
