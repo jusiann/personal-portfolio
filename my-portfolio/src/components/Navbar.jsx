@@ -100,11 +100,11 @@ export const Navbar = () => {
         {/* MOBILE NAVIGATION */}
         <div
           className={cn(
-            "fixed inset-0 bg-background/95 backdrop-blur-md z-40 flex flex-col items-center justify-center",
-            "transition-all duration-300 md:hidden",
+            "fixed top-0 right-0 h-screen w-full bg-background/95 backdrop-blur-md z-40 flex flex-col items-center justify-center",
+            "transition-transform duration-300 md:hidden",
             isMenuOpen
-              ? "opacity-100 pointer-events-auto"
-              : "opacity-0 pointer-events-none"
+              ? "translate-x-0"
+              : "translate-x-full"
           )}
         >
 
