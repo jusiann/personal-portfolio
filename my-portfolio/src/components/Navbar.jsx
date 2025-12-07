@@ -51,7 +51,7 @@ export const Navbar = () => {
             to={`/${lang}`}
           >
             <span className="relative z-10">
-              <span className="text-glow/50 text-foreground"> Adil </span>{" "}
+              <span className="text-glow/50 text-foreground"> Aidy </span>{" "}
               Portfolio
             </span>
           </Link>

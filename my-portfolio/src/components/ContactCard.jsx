@@ -15,7 +15,8 @@ export const ContactCard = () => {
         {value: "backend", label: "Backend Development"},
         {value: "frontend", label: "Frontend Development"},
         {value: "web-design", label: "Web Design / UI UX"},
-        {value: "mobile-app", label: "Desktop/Mobile App"}
+        {value: "mobile-app", label: "Desktop/Mobile App"},
+        {value: "other", label: "Other"},
     ];
 
     const handleChange = (event) => {
