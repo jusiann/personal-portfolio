@@ -1,4 +1,4 @@
-import { CrimsonWebBackground } from "../components/CrimsonWebBackground";
+ import { CrimsonWebBackground } from "../components/CrimsonWebBackground";
 import { Navbar } from "../components/Navbar";
 import { PageTransition } from "../components/PageTransition";
 import { HomeCard } from "../components/HomeCard";
@@ -9,7 +9,7 @@ export const Home = () => {
         <PageTransition>
             <div className="
                 min-h-screen 
-                bg-background 
+                bg-background
                 text-foreground 
                 overflow-x-hidden
                 flex
