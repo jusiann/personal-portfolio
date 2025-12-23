@@ -2,7 +2,7 @@
     "name": "profile_name",
     "surname": "profile_surname",
     "aboutText": "profile_about_text",
-    "tagline": "profile_tagline",
+    "summary": "profile_tagline",
     "avatar": "/assets/images/profile_photo.png",
     "education": [
         {

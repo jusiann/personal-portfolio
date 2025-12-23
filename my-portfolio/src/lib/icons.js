@@ -6,7 +6,10 @@ import {
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
 import { VscVscode } from 'react-icons/vsc';
-import { FiMail, FiPhone, FiUser, FiCalendar, FiBriefcase, FiMapPin, FiGlobe, FiDownload } from 'react-icons/fi';
+import { 
+    FiMail, FiPhone, FiUser, FiCalendar, FiBriefcase,
+    FiMapPin, FiGlobe, FiDownload, FiSend, FiCheck, FiAlertCircle, FiBookmark 
+} from 'react-icons/fi';
 
 export const skillIconMap = {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
@@ -32,16 +35,18 @@ export const uiIcons = {
     mapPin: FiMapPin,
     globe: FiGlobe,
     download: FiDownload,
+    send: FiSend,
+    check: FiCheck,
+    alertCircle: FiAlertCircle,
+    bookmark: FiBookmark,
 };
 
 export {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
     SiCplusplus, SiPython, SiPostgresql, SiMongodb, SiMysql, SiNodedotjs, SiExpress,
     SiGit, SiPostman, SiBlender, SiUnity, SiJsonwebtokens, SiNpm, SiJira, SiEslint,
-    SiFlutter,
-    FaJava, VscVscode,
-
+    SiFlutter, FaJava, VscVscode,
     SiGithub, SiLinkedin, SiInstagram,
-
     FiMail, FiPhone, FiUser, FiCalendar, FiBriefcase, FiMapPin, FiGlobe, FiDownload,
+    FiSend, FiCheck, FiAlertCircle, FiBookmark,
 };

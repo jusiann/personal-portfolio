@@ -1,4 +1,4 @@
-import { useLanguage } from "../lib/utils";
+import {useLanguage} from "../lib/utils";
 
 export const Footer = () => {
     const { translate } = useLanguage();
