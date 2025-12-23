@@ -10,7 +10,7 @@ export const ProjectCard = () => {
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
     const [activeFilter, setActiveFilter] = useState('all');
 
-    // Filter categories
+    //  FILTER
     const categories = [
         { id: 'all', labelKey: 'projects.filter_all' },
         { id: 'fullstack', labelKey: 'projects.filter_fullstack' },
@@ -18,14 +18,14 @@ export const ProjectCard = () => {
         { id: 'desktop', labelKey: 'projects.filter_desktop' },
     ];
 
-    // Map JSON data to expected format with dynamic translation
+    // MAP PROJECT JSON DATA
     const allProjects = projectsData.map(project => ({
         ...project,
         name: translate(project.name),
         description: translate(project.description)
     }));
 
-    // Filter projects based on active filter
+    // FILTER PROJECT BY CATEGORY
     const projects = activeFilter === 'all'
         ? allProjects
         : allProjects.filter(p => p.category === activeFilter);
@@ -54,7 +54,7 @@ export const ProjectCard = () => {
         }
     };
 
-    // Single Project Card Component
+    // PROJECT CARD COMPONENT
     const SingleProjectCard = ({ project }) => (
         <div
             onClick={() => openModal(project)}
@@ -76,17 +76,17 @@ export const ProjectCard = () => {
                 hover:shadow-primary/10
             "
         >
-            {/* Project Image */}
+            {/* IMAGE */}
             <div className="relative aspect-video overflow-hidden">
                 <img
                     src={project.images[0]}
                     alt={project.name}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 />
-                {/* Overlay on hover */}
+                {/* OVERLAY ON HOVER */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-300" />
 
-                {/* Click to view hint */}
+                {/* CLICK TO VIEW HINT */}
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <span className="px-4 py-2 rounded-full bg-primary/90 text-white text-sm font-medium backdrop-blur-sm">
                         {translate('projects.view_details')}
@@ -94,16 +94,18 @@ export const ProjectCard = () => {
                 </div>
             </div>
 
-            {/* Project Info */}
+            {/* INFO */}
             <div className="p-4">
-                {/* Title */}
+                
+                {/* TITLE */}
                 <h3 className="text-lg font-heading font-bold text-foreground group-hover:text-primary transition-colors duration-300 line-clamp-1 mb-3">
                     {project.name}
                 </h3>
 
-                {/* GitHub and Technology Icons - Same Row */}
+                {/* GITHUB AND TECHNOLOGY ICONS */}
                 <div className="flex items-center justify-between">
-                    {/* Technology Icons */}
+                    
+                    {/* TECHNOLOGY ICONS */}
                     <div className="flex items-center gap-3">
                         {project.technologies?.map((techName, index) => {
                             const TechIcon = getSkillIcon(techName);
@@ -115,7 +117,7 @@ export const ProjectCard = () => {
                         })}
                     </div>
 
-                    {/* GitHub Link */}
+                    {/* GITHUB LINK */}
                     {project.githubUrl && (
                         <a
                             href={project.githubUrl}
@@ -130,7 +132,7 @@ export const ProjectCard = () => {
                 </div>
             </div>
 
-            {/* Glow effect on hover */}
+            {/* GLOW EFFECT ON HOVER */}
             <div className="absolute -inset-1 bg-primary/10 blur-xl opacity-0 group-hover:opacity-50 transition-opacity duration-300 -z-10" />
         </div>
     );
@@ -166,7 +168,7 @@ export const ProjectCard = () => {
                     ))}
                 </div>
 
-                {/* No projects message */}
+                {/* NO PROJECTS MESSAGE */}
                 {projects.length === 0 && (
                     <div className="text-center py-12">
                         <p className="text-foreground/50 text-lg">
@@ -189,7 +191,7 @@ export const ProjectCard = () => {
                 />
             </div>
 
-            {/* PROJECT DETAIL MODAL */}
+            {/* DETAIL MODAL */}
             {selectedProject && (
                 <div
                     className="fixed inset-0 z-100 flex items-center justify-center bg-black/80 backdrop-blur-md p-4 animate-fade-in"
@@ -210,14 +212,14 @@ export const ProjectCard = () => {
                         "
                         onClick={(e) => e.stopPropagation()}
                     >
-                        {/* Modal Content */}
+                        {/* MODAL CONTENT */}
                         <div className="p-6 md:p-8 overflow-y-auto max-h-[90vh]">
                             {/* Title */}
                             <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground mb-6">
                                 {selectedProject.name}
                             </h2>
 
-                            {/* Image Gallery */}
+                            {/* IMAGES */}
                             <div className="relative w-full max-w-lg mx-auto aspect-video bg-black/20 rounded-xl overflow-hidden mb-6 border border-primary/20">
                                 <img
                                     src={selectedProject.images[currentImageIndex]}
@@ -225,7 +227,7 @@ export const ProjectCard = () => {
                                     className="w-full h-full object-contain"
                                 />
 
-                                {/* Image Navigation */}
+                                {/* IMAGE NAV */}
                                 {selectedProject.images.length > 1 && (
                                     <>
                                         <button
@@ -245,13 +247,13 @@ export const ProjectCard = () => {
                                             </svg>
                                         </button>
 
-                                        {/* Image indicators */}
+                                        {/* INDICATORS */}
                                         <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
                                             {selectedProject.images.map((_, index) => (
                                                 <button
                                                     key={index}
-                                                    onClick={(e) => {
-                                                        e.stopPropagation();
+                                                    onClick={(event) => {
+                                                        event.stopPropagation();
                                                         setCurrentImageIndex(index);
                                                     }}
                                                     className={`w-1.5 h-1.5 rounded-full transition-all ${index === currentImageIndex
@@ -265,13 +267,13 @@ export const ProjectCard = () => {
                                 )}
                             </div>
 
-                            {/* Description */}
+                            {/* DESCRIPTION */}
                             <p className="text-foreground/80 leading-relaxed text-justify text-sm md:text-base">
                                 {selectedProject.description}
                             </p>
                         </div>
 
-                        {/* Close Button */}
+                        {/* CLOSE BUTTON */}
                         <button
                             className="absolute top-4 right-4 text-foreground/60 hover:text-foreground p-2 hover:bg-primary/10 rounded-full transition-all"
                             onClick={closeModal}
@@ -281,7 +283,7 @@ export const ProjectCard = () => {
                             </svg>
                         </button>
 
-                        {/* Glow effect */}
+                        {/* GLOW EFFECT */}
                         <div className="absolute -inset-4 bg-primary/10 blur-3xl -z-10 opacity-50" />
                     </div>
                 </div>

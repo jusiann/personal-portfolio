@@ -1,4 +1,3 @@
-import { HomeImage } from './HomeImage';
 import { SocialLinks } from './SocialLinks';
 import { TypingEffect } from './TypingEffect';
 import { useLanguage } from '../lib/utils';
@@ -37,11 +36,18 @@ export const HomeCard = () => {
                     <div className="relative z-10">
 
                         {/* PROFILE IMAGE FOR MOBILE */}
-                        <div className="md:hidden mb-8">
-                            <HomeImage
-                                src="/assets/images/profile_photo.png"
-                                alt={`${translate('home.name')} ${translate('home.surname')}`}
-                            />
+                        <div className="md:hidden flex justify-center mb-8">
+                            <div className="relative group animate-pulse-subtle">
+                                <div className="absolute -inset-1 bg-linear-to-br from-primary via-primary/60 to-primary/30 rounded-full blur-md group-hover:blur-lg transition-all duration-300" />
+                                <div className="relative w-40 h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:scale-105 transition-transform duration-300">
+                                    <img
+                                        src="/assets/images/profile_photo.png"
+                                        alt={`${translate('home.name')} ${translate('home.surname')}`}
+                                        className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
+                                    />
+                                </div>
+                                <div className="absolute inset-0 rounded-full shadow-[inset_0_0_20px_rgba(220,38,38,0.2)] pointer-events-none" />
+                            </div>
                         </div>
 
                         {/* NAME SURNAME TITLE */}
@@ -85,7 +91,7 @@ export const HomeCard = () => {
                                 leading-relaxed
                                 text-justify
                             ">
-                                {translate('home.tagline')}
+                                {translate('home.summary')}
                             </p>
                         </div>
 
@@ -95,11 +101,19 @@ export const HomeCard = () => {
 
                 {/* PROFILE IMAGE FOR DESKTOP */}
                 <div className="hidden md:flex items-center justify-center shrink-0">
-                    <HomeImage
-                        src="/assets/images/profile_photo.png"
-                        alt={`${translate('home.name')} ${translate('home.surname')}`}
-                        size="large"
-                    />
+                    <div className="flex justify-center">
+                        <div className="relative group animate-pulse-subtle">
+                            <div className="absolute -inset-1 bg-linear-to-br from-primary via-primary/60 to-primary/30 rounded-full blur-md group-hover:blur-lg transition-all duration-300" />
+                            <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:scale-105 transition-transform duration-300">
+                                <img
+                                    src="/assets/images/profile_photo.png"
+                                    alt={`${translate('home.name')} ${translate('home.surname')}`}
+                                    className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
+                                />
+                            </div>
+                            <div className="absolute inset-0 rounded-full shadow-[inset_0_0_20px_rgba(220,38,38,0.2)] pointer-events-none" />
+                        </div>
+                    </div>
                 </div>
 
                 {/* GLOW EFFECT FOR CARD */}

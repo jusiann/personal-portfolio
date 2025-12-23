@@ -1,43 +1,43 @@
-import { useLanguage } from '../lib/utils';
-import { getSkillIcon } from '../lib/icons';
+import {useLanguage} from '../lib/utils';
+import {getSkillIcon} from '../lib/icons';
 
 import skillsData from '../data/skills.json';
 
 export const SkillsCard = () => {
     const { translate } = useLanguage();
 
-    const skillsDataWithIcons = {
+    const allSkills = {
         frontend: skillsData.frontend.map(s => ({ ...s, icon: getSkillIcon(s.icon) })),
         backend: skillsData.backend.map(s => ({ ...s, icon: getSkillIcon(s.icon) })),
         tools: skillsData.tools.map(s => ({ ...s, icon: getSkillIcon(s.icon) }))
     };
 
-    const SkillCard = ({ skill }) => {
+    const SingleSkillCard = ({ skill }) => {
         const totalSegments = 5;
         const filledSegments = skill.level;
-        const radius = 16;
-        const cx = 22;
-        const cy = 22;
-        const gapDegrees = 20;
-        const segmentDegrees = (360 - (gapDegrees * totalSegments)) / totalSegments;
+        const circleRadius = 16;
+        const centerX = 22;
+        const centerY = 22;
+        const gapAngle = 20;
+        const segmentAngle = (360 - (gapAngle * totalSegments)) / totalSegments;
 
-        const describeArc = (startAngle, endAngle) => {
-            const start = {
-                x: cx + radius * Math.cos((startAngle - 90) * Math.PI / 180),
-                y: cy + radius * Math.sin((startAngle - 90) * Math.PI / 180)
+        const createArcPath = (startAngle, endAngle) => {
+            const startPoint = {
+                x: centerX + circleRadius * Math.cos((startAngle - 90) * Math.PI / 180),
+                y: centerY + circleRadius * Math.sin((startAngle - 90) * Math.PI / 180)
             };
-            const end = {
-                x: cx + radius * Math.cos((endAngle - 90) * Math.PI / 180),
-                y: cy + radius * Math.sin((endAngle - 90) * Math.PI / 180)
+            const endPoint = {
+                x: centerX + circleRadius * Math.cos((endAngle - 90) * Math.PI / 180),
+                y: centerY + circleRadius * Math.sin((endAngle - 90) * Math.PI / 180)
             };
             const largeArcFlag = endAngle - startAngle <= 180 ? 0 : 1;
-            return `M ${start.x} ${start.y} A ${radius} ${radius} 0 ${largeArcFlag} 1 ${end.x} ${end.y}`;
+            return `M ${startPoint.x} ${startPoint.y} A ${circleRadius} ${circleRadius} 0 ${largeArcFlag} 1 ${endPoint.x} ${endPoint.y}`;
         };
 
         const getSegmentPath = (index) => {
-            const startAngle = index * (segmentDegrees + gapDegrees);
-            const endAngle = startAngle + segmentDegrees;
-            return describeArc(startAngle, endAngle);
+            const startAngle = index * (segmentAngle + gapAngle);
+            const endAngle = startAngle + segmentAngle;
+            return createArcPath(startAngle, endAngle);
         };
 
         return (
@@ -53,10 +53,8 @@ export const SkillsCard = () => {
                 hover:scale-105
                 cursor-default
             ">
-                {/* Glow effect on hover */}
                 <div className="absolute inset-0 rounded-xl bg-primary/10 opacity-0 group-hover:opacity-100 blur-xl transition-opacity duration-300 -z-10" />
 
-                {/* 5-Segment Circular Progress */}
                 <div className="relative w-14 h-14 mb-2">
                     <svg className="w-14 h-14" viewBox="0 0 44 44">
                         {[...Array(totalSegments)].map((_, i) => (
@@ -106,38 +104,39 @@ export const SkillsCard = () => {
                     {/* CONTENT */}
                     <div className="p-6 md:p-8">
                         <div className="space-y-6">
-                            {/* Frontend */}
+
+                            {/* FRONTEND */}
                             <div>
                                 <h4 className="text-sm font-semibold text-primary mb-3 text-center uppercase tracking-wider">
                                     {translate('skills.frontend')}
                                 </h4>
                                 <div className="flex flex-wrap justify-center gap-3">
-                                    {skillsDataWithIcons.frontend.map(skill => (
-                                        <SkillCard key={skill.name} skill={skill} />
+                                    {allSkills.frontend.map(skill => (
+                                        <SingleSkillCard key={skill.name} skill={skill} />
                                     ))}
                                 </div>
                             </div>
 
-                            {/* Backend */}
+                            {/* BACKEND */}
                             <div>
                                 <h4 className="text-sm font-semibold text-primary mb-3 text-center uppercase tracking-wider">
                                     {translate('skills.backend')}
                                 </h4>
                                 <div className="flex flex-wrap justify-center gap-3">
-                                    {skillsDataWithIcons.backend.map(skill => (
-                                        <SkillCard key={skill.name} skill={skill} />
+                                    {allSkills.backend.map(skill => (
+                                        <SingleSkillCard key={skill.name} skill={skill} />
                                     ))}
                                 </div>
                             </div>
 
-                            {/* Tools */}
+                            {/* TOOLS */}
                             <div>
                                 <h4 className="text-sm font-semibold text-primary mb-3 text-center uppercase tracking-wider">
                                     {translate('skills.tools')}
                                 </h4>
                                 <div className="flex flex-wrap justify-center gap-3">
-                                    {skillsDataWithIcons.tools.map(skill => (
-                                        <SkillCard key={skill.name} skill={skill} />
+                                    {allSkills.tools.map(skill => (
+                                        <SingleSkillCard key={skill.name} skill={skill} />
                                     ))}
                                 </div>
                             </div>

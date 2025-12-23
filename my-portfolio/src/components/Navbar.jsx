@@ -1,9 +1,9 @@
-import { cn, useLanguage } from '../lib/utils';
-import { Menu, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
-import { useLocation, Link } from 'react-router-dom';
-import { ThemeToggle } from './ThemeToggle';
-import { LanguageToggle } from './LanguageToggle';
+import {cn, useLanguage} from '../lib/utils';
+import {Menu, X} from 'lucide-react';
+import {useEffect, useState} from 'react';
+import {useLocation, Link} from 'react-router-dom';
+import {ThemeToggle} from './ThemeToggle';
+import {LanguageToggle} from './LanguageToggle';
 
 export const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -85,7 +85,7 @@ export const Navbar = () => {
               </Link>
             ))}
 
-          {/* HIRE ME BUTTON - Special Styling */}
+          {/* HIRE ME BUTTON */}
           <Link
             to="/contact"
             className={cn(
@@ -144,7 +144,7 @@ export const Navbar = () => {
                 </Link>
               ))}
 
-            {/* HIRE ME BUTTON - Mobile */}
+            {/* HIRE ME BUTTON - MOBILE */}
             <Link
               to="/contact"
               className={cn(

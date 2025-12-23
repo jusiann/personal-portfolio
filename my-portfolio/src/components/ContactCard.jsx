@@ -1,20 +1,15 @@
-import { useState } from 'react';
-import { useLanguage } from '../lib/utils';
-import { FiMail, FiPhone, FiMapPin, FiSend, FiCheck, FiAlertCircle, FiUser } from 'react-icons/fi';
-import { SiReact, SiNodedotjs, SiUnity, SiJavascript } from 'react-icons/si';
+import {useState} from 'react';
+import {useLanguage} from '../lib/utils';
+import {FiMail, FiPhone, FiMapPin, FiSend, FiCheck, FiAlertCircle, FiUser, FiBookmark, SiReact, SiNodedotjs, SiUnity, SiJavascript} from '../lib/icons';
 import emailjs from '@emailjs/browser';
 
-// EmailJS Credentials
-const EMAILJS_SERVICE_ID = 'service_4tkmm6c';
-const EMAILJS_TEMPLATE_ID = 'template_ugb57q9';
-const EMAILJS_PUBLIC_KEY = 'nIPGEoAjQwSBWiens';
-
 export const ContactCard = () => {
-    const { translate } = useLanguage();
+    const {translate} = useLanguage();
     const [name, setName] = useState('');
+    
     const [email, setEmail] = useState('');
     const [message, setMessage] = useState('');
-    const [status, setStatus] = useState('idle'); // idle, loading, success, error
+    const [status, setStatus] = useState('idle');
 
     const techSkills = [
         { Icon: SiReact, name: "React" },
@@ -28,27 +23,23 @@ export const ContactCard = () => {
         setStatus('loading');
 
         try {
-            // EmailJS ile mail gönder
             await emailjs.send(
-                EMAILJS_SERVICE_ID,
-                EMAILJS_TEMPLATE_ID,
+                import.meta.env.VITE_EMAILJS_SERVICE_ID,
+                import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
                 {
                     from_name: name,
                     from_email: email,
                     from_message: message,
                 },
-                EMAILJS_PUBLIC_KEY
+                import.meta.env.VITE_EMAILJS_PUBLIC_KEY
             );
 
             setStatus('success');
             setName('');
             setEmail('');
             setMessage('');
-
-            // 3 saniye sonra durumu sıfırla
             setTimeout(() => setStatus('idle'), 3000);
         } catch (error) {
-            console.error('EmailJS Error:', error);
             setStatus('error');
             setTimeout(() => setStatus('idle'), 3000);
         }
@@ -57,7 +48,7 @@ export const ContactCard = () => {
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex items-center justify-center pt-32 pb-8">
 
-            {/* HIRE ME CARD - Sağlı Sollu Eşit Düzen */}
+            {/* HIRE ME CARD */}
             <div className="flex items-center justify-center w-full max-w-6xl">
                 <div
                     className="
@@ -77,9 +68,10 @@ export const ContactCard = () => {
                 >
                     <div className="grid md:grid-cols-2">
 
-                        {/* SOL TARAF - İletişim Bilgileri */}
+                        {/* LEFT SIDE - CONTACT INFORMATION */}
                         <div className="p-8 md:p-12 flex flex-col justify-center">
-                            {/* Başlık */}
+                            
+                            {/* TITLE */}
                             <h2 className="
                                 text-3xl 
                                 md:text-4xl 
@@ -91,11 +83,12 @@ export const ContactCard = () => {
                             ">
                                 {translate('hireme.title')}
                             </h2>
+
                             <p className="text-foreground/60 mb-8 leading-relaxed">
                                 {translate('hireme.description')}
                             </p>
 
-                            {/* İletişim Bilgileri */}
+                            {/* CONTENT */}
                             <div className="space-y-4 mb-8">
                                 <a
                                     href="mailto:adilefe257@gmail.com"
@@ -125,19 +118,19 @@ export const ContactCard = () => {
                                 </div>
                             </div>
 
-                            {/* Uzmanlık Alanları */}
+                            {/* SKILLS */}
                             <div>
                                 <span className="text-sm text-foreground/50 uppercase tracking-wider mb-3 block">
                                     {translate('hireme.skills_label')}
                                 </span>
-                                <div className="flex gap-3">
+                                <div className="flex justify-center gap-3">
                                     {techSkills.map((skill, index) => (
                                         <div
                                             key={index}
-                                            className="p-2 rounded-lg bg-primary/10 text-foreground/70 hover:text-primary hover:bg-primary/20 transition-all"
+                                            className="p-3 rounded-lg bg-primary/10"
                                             title={skill.name}
                                         >
-                                            <skill.Icon className="w-6 h-6" />
+                                            <skill.Icon className="w-5 h-5 text-primary" />
                                         </div>
                                     ))}
                                 </div>
@@ -146,14 +139,14 @@ export const ContactCard = () => {
 
                         </div>
 
-                        {/* SAĞ TARAF - İletişim Formu */}
+                        {/* RIGHT SIDE - CONTACT FORM */}
                         <div className="p-8 md:p-12 flex flex-col justify-center">
                             <h3 className="text-xl font-heading font-semibold text-foreground mb-6">
                                 {translate('hireme.subtitle')}
                             </h3>
 
                             <form onSubmit={handleSubmit} className="space-y-5">
-                                {/* AD SOYAD */}
+                                {/* NAME FIELD */}
                                 <div className="space-y-2">
                                     <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                         <FiUser className="text-primary" />
@@ -185,7 +178,7 @@ export const ContactCard = () => {
                                     />
                                 </div>
 
-                                {/* E-POSTA */}
+                                {/* EMAIL FIELD */}
                                 <div className="space-y-2">
                                     <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
                                         <FiMail className="text-primary" />
@@ -217,10 +210,10 @@ export const ContactCard = () => {
                                     />
                                 </div>
 
-                                {/* MESAJ */}
+                                {/* MESSAGE FIELD */}
                                 <div className="space-y-2">
                                     <label className="flex items-center gap-2 text-sm font-medium text-foreground/80">
-                                        <FiSend className="text-primary" />
+                                        <FiBookmark className="text-primary" />
                                         {translate('hireme.message')}
                                     </label>
                                     <textarea
@@ -250,7 +243,7 @@ export const ContactCard = () => {
                                     />
                                 </div>
 
-                                {/* GÖNDER BUTONU */}
+                                {/* SUBMIT BUTTON */}
                                 <button
                                     type="submit"
                                     disabled={status === 'loading'}

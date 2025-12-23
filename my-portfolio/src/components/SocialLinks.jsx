@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react';
-import { useLanguage } from '../lib/utils';
-import { FiDownload, SiGithub, SiLinkedin, SiInstagram, SiReact, SiNodedotjs, SiCplusplus, SiUnity } from '../lib/icons';
+import {useState, useEffect} from 'react';
+import {useLanguage} from '../lib/utils';
+import {FiDownload, SiGithub, SiLinkedin, SiInstagram, SiReact, SiNodedotjs, SiCplusplus, SiUnity} from '../lib/icons';
 
 export const SocialLinks = () => {
     const { translate } = useLanguage();
@@ -25,7 +25,6 @@ export const SocialLinks = () => {
         },
     ];
 
-    // Rotating skill icons
     const rotatingSkills = [
         { Icon: SiReact, name: 'React' },
         { Icon: SiNodedotjs, name: 'Node.js' },
@@ -33,7 +32,6 @@ export const SocialLinks = () => {
         { Icon: SiUnity, name: 'Unity' },
     ];
 
-    // Rotate icons every 1 second (synced with pulse animation)
     useEffect(() => {
         const interval = setInterval(() => {
             setCurrentIconIndex((prev) => (prev + 1) % rotatingSkills.length);
@@ -49,6 +47,7 @@ export const SocialLinks = () => {
 
             {/* LEFT SIDE */}
             <div className="flex flex-col md:flex-row items-center gap-4">
+                
                 {/* CV DOWNLOAD BUTTON */}
                 <a
                     href="/cv.pdf"

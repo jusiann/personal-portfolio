@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from "react";
+import {useEffect, useState, useCallback} from "react";
 
 export const CrimsonWebBackground = () => {
   const [nodes, setNodes] = useState([]);
@@ -43,7 +43,7 @@ export const CrimsonWebBackground = () => {
   useEffect(() => {
     const generateNodes = () => {
       const numberOfNodes = Math.floor(
-        (window.innerWidth * window.innerHeight) / 50000
+        (window.innerWidth * window.innerHeight) / 50000 + 12
       );
 
       const newNodes = [];
@@ -82,7 +82,7 @@ export const CrimsonWebBackground = () => {
     let animationId;
     let lastTime = 0;
     let frameCount = 0;
-    const targetFPS = 30; // 30 FPS hedef
+    const targetFPS = 50;
     const frameInterval = 1000 / targetFPS;
 
     const animate = (currentTime) => {
@@ -120,7 +120,6 @@ export const CrimsonWebBackground = () => {
           };
         });
 
-        // Line'ları her 4 frame'de bir güncelle (performans için)
         if (frameCount % 4 === 0) {
           generatelines(newNodes);
         }
