@@ -1,10 +1,10 @@
-import { CrimsonWebBackground } from "../components/CrimsonWebBackground";
-import { Navbar } from "../components/Navbar";
-import { PageTransition } from "../components/PageTransition";
-import { ProjectCard } from "../components/ProjectCard";
-import { Footer } from "../components/Footer";
+import CrimsonWebBackground from "../components/CrimsonWebBackground";
+import Navbar from "../components/Navbar";
+import PageTransition from "../components/PageTransition";
+import ProjectCard from "../components/ProjectCard";
+import Footer from "../components/Footer";
 
-export const Projects = () => {
+function Projects() {
     return (
         <PageTransition>
             <div className="
@@ -30,4 +30,6 @@ export const Projects = () => {
             </div>
         </PageTransition>
     );
-};
+}
+
+export default Projects;

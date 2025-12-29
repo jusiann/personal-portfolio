@@ -1,10 +1,10 @@
-import { CrimsonWebBackground } from "../components/CrimsonWebBackground";
-import { Navbar } from "../components/Navbar";
-import { PageTransition } from "../components/PageTransition";
-import { SkillsCard } from "../components/SkillsCard";
-import { Footer } from "../components/Footer";
+import CrimsonWebBackground from "../components/CrimsonWebBackground";
+import Navbar from "../components/Navbar";
+import PageTransition from "../components/PageTransition";
+import SkillsCard from "../components/SkillsCard";
+import Footer from "../components/Footer";
 
-export const Skills = () => {
+function Skills() {
     return (
         <PageTransition>
             <div className="
@@ -30,4 +30,6 @@ export const Skills = () => {
             </div>
         </PageTransition>
     );
-};
+}
+
+export default Skills;

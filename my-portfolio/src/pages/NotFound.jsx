@@ -1,6 +1,6 @@
 import {CrimsonWebBackground} from '../components/CrimsonWebBackground';
 
-export const NotFound = () => {
+function NotFound() {
     return (
         <div className="
                 min-h-screen 
@@ -37,4 +37,6 @@ export const NotFound = () => {
                 </div>
         </div>
     );
-};
+}
+
+export default NotFound;
