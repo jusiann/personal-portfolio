@@ -43,6 +43,15 @@
             "yapiradar_company": "YAPIRADAR INC.",
             "yapiradar_start": "2024",
             "yapiradar_description": "Actively working on backend development processes, providing technical support, debugging and performing system maintenance."
+        },
+        "hobbies_title": "Interests & Hobbies",
+        "hobbies": {
+            "fitness": "Fitness",
+            "walking": "Walking",
+            "origami": "Origami",
+            "reading": "Reading",
+            "photography": "Video Games",
+            "music": "Listening to Music"
         }
     },
     "skills": {
@@ -89,9 +98,12 @@
         "first_name_placeholder": "Your first name",
         "name_label": "Full Name",
         "name_placeholder": "Your Full Name",
+        "email_placeholder": "example@email.com",
         "last_name": "Last Name",
         "last_name_placeholder": "Your last name",
         "subject": "Subject",
+        "subject_label": "Subject",
+        "subject_placeholder": "Subject of your message",
         "message": "Your Message",
         "message_placeholder": "Describe your project or job offer here...",
         "submit": "Send Message",
