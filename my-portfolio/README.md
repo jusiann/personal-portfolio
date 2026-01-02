@@ -127,11 +127,3 @@ my-portfolio/
 | Yetenekler | `/skills` | Teknik beceriler ve seviye göstergeleri |
 | Projeler | `/projects` | Proje kartları ve filtreleme |
 | İletişim | `/contact` | İletişim formu |
-
-## Ders Bilgisi
-
-Bu proje, **BLG331 - Web Teknolojileri** dersi dönem projesi kapsamında geliştirilmiştir.
-
-## Lisans
-
-Bu proje eğitim amaçlı geliştirilmiştir.
