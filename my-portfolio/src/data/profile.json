@@ -1,30 +1,15 @@
 {
-    "name": "profile_name",
-    "surname": "profile_surname",
-    "aboutText": "profile_about_text",
-    "summary": "profile_tagline",
+    "name": "Adil Efe",
+    "title": "Full Stack Developer",
+    "bio": "İstanbul Rumeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Özellikle backend geliştirme ve web teknolojilerine ilgi duyuyorum. Takım çalışmasına yatkın, öğrenmeye açık ve sorumluluk sahibi biriyim. Projelerimde sürekli kendimi geliştirmeye ve yeni teknolojiler öğrenmeye çalışıyorum.",
     "avatar": "/assets/images/profile_photo.png",
-    "education": [
-        {
-            "degree": "education_university_degree",
-            "school": "education_university_name",
-            "start": "education_university_start",
-            "end": "present"
-        },
-        {
-            "degree": "education_highschool_degree",
-            "school": "education_highschool_name",
-            "start": "education_highschool_start",
-            "end": "education_highschool_end"
-        }
-    ],
-    "experience": [
-        {
-            "title": "experience_yapiradar_title",
-            "company": "experience_yapiradar_company",
-            "start": "experience_yapiradar_start",
-            "end": "present",
-            "description": "experience_yapiradar_description"
-        }
-    ]
+    "email": "adilefe257@gmail.com",
+    "phone": "+90 545 676 43 24",
+    "location": "İstanbul / Türkiye",
+    "social": {
+        "github": "https://github.com/jusiann",
+        "linkedin": "https://www.linkedin.com/in/adilefe/",
+        "twitter": "https://www.instagram.com/adilefe_"
+    },
+    "cvFile": "/cv.pdf"
 }

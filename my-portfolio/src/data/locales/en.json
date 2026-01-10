@@ -7,20 +7,13 @@
         "hireme": "Hire Me"
     },
     "home": {
-        "name": "Adil",
-        "surname": "Efe",
-        "summary": "Passionate developer focused on web technologies and software development. I create modern and performant applications with user experience as a top priority.",
         "download_cv": "Download CV"
     },
     "resume": {
         "about_title": "About Me",
-        "about_text": "I am a 3rd year Computer Engineering student at Istanbul Rumeli University. I am particularly interested in backend development and web technologies. I am team-oriented, open to learning, and responsible. I constantly strive to improve myself and learn new technologies in my projects.",
         "birth_day": "7",
         "birth_year": "2004",
         "february": "February",
-        "email": "adilefe257@gmail.com",
-        "phone": "+90 545 676 43 24",
-        "location": "Istanbul / Turkey",
         "position": "Backend Development and Technical Support",
         "present": "Present",
         "turkish": "Turkish",

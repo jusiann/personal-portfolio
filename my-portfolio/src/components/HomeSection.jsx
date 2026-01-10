@@ -1,6 +1,7 @@
 import SocialLinks from './SocialLinks';
 import TypingEffect from './TypingEffect';
 import {useLanguage} from '../lib/utils';
+import profileData from '../data/profile.json';
 
 function HomeSection() {
   const { translate, lang } = useLanguage();
@@ -22,8 +23,8 @@ function HomeSection() {
                     <div className="absolute -inset-1 bg-linear-to-br from-primary via-primary/60 to-primary/30 rounded-full blur-md group-hover:blur-lg transition-all duration-300" />
                     <div className="relative w-40 h-40 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:scale-105 transition-transform duration-300">
                         <img
-                            src="/assets/images/profile_photo.png"
-                            alt={`${translate('home.name')} ${translate('home.surname')}`}
+                            src={profileData.avatar}
+                            alt={profileData.name}
                             className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
                         />
                     </div>
@@ -33,9 +34,9 @@ function HomeSection() {
 
             {/* NAME SURNAME TITLE */}
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mb-2 tracking-tight text-center md:text-left">
-                {translate('home.name')}{' '}
+                {profileData.name.split(' ')[0]}{' '}
                 <span className="text-primary">
-                {translate('home.surname')}
+                {profileData.name.split(' ')[1]}
                 </span>
             </h1>
           
@@ -45,7 +46,7 @@ function HomeSection() {
 
             {/* DESCRIPTION */}
             <p className="text-base md:text-lg text-foreground/80 leading-relaxed mb-8 max-w-2xl text-center md:text-left">
-                {translate('home.summary')}
+                {profileData.bio}
             </p>
 
             <SocialLinks />
@@ -57,8 +58,8 @@ function HomeSection() {
                 <div className="absolute -inset-1 bg-linear-to-br from-primary via-primary/60 to-primary/30 rounded-full blur-md group-hover:blur-lg transition-all duration-300" />
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:scale-105 transition-transform duration-300">
                     <img
-                    src="/assets/images/profile_photo.png"
-                    alt={`${translate('home.name')} ${translate('home.surname')}`}
+                    src={profileData.avatar}
+                    alt={profileData.name}
                     className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
                     />
                 </div>

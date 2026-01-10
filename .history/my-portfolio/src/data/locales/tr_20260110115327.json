@@ -1,0 +1,110 @@
+{
+    "nav": {
+        "home": "Ana Sayfa",
+        "resume": "Özgeçmiş",
+        "skills": "Yetenekler",
+        "projects": "Projeler",
+        "hireme": "İşe Al"
+    },
+    "home": {
+        "download_cv": "CV İndir"
+    },
+    "resume": {
+        "about_title": "Hakkımda",
+        "birth_day": "7",
+        "birth_year": "2004",
+        "february": "Şubat",
+        "position": "Backend Geliştirme ve Teknik Destek",
+        "present": "Devam Ediyor",
+        "turkish": "Türkçe",
+        "english": "İngilizce",
+        "native": "Ana Dil",
+        "english_level": "B1",
+        "education_title": "Eğitim",
+        "experience_title": "İş Deneyimi",
+        "education": {
+            "university_degree": "Bilgisayar Mühendisliği",
+            "university_name": "İstanbul Rumeli Üniversitesi",
+            "university_start": "2023",
+            "highschool_degree": "Lise",
+            "highschool_name": "Atilla Uras Anadolu Lisesi",
+            "highschool_start": "2018",
+            "highschool_end": "2022"
+        },
+        "experience": {
+            "yapiradar_title": "Backend Teknik Destek",
+            "yapiradar_company": "YAPIRADAR A.Ş.",
+            "yapiradar_start": "2024",
+            "yapiradar_description": "Backend geliştirme süreçlerinde aktif olarak çalışıyor, teknik destek sağlıyor, hata ayıklama ve sistem bakımı yapıyorum."
+        },
+        "hobbies_title": "İlgi Alanları & Hobiler",
+        "hobbies": {
+            "fitness": "Fitness",
+            "walking": "Yürüyüş",
+            "origami": "Origami",
+            "reading": "Kitap Okuma",
+            "photography": "Video Oyunları",
+            "music": "Müzik Dinleme"
+        }
+    },
+    "skills": {
+        "title": "Teknik Yetenekler",
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "tools": "Araçlar & Platform"
+    },
+    "projects": {
+        "view_details": "Detayları Gör",
+        "filter_all": "Tümü",
+        "filter_fullstack": "Full Stack",
+        "filter_mobile": "Mobil",
+        "filter_desktop": "Masaüstü",
+        "parkour": {
+            "name": "Parkour/Shooter Game",
+            "description": "Unity oyun motoru ve C# dili kullanılarak geliştirilen bu proje, Blender ile modellenen özgün varlıklarla zenginleştirilmiş bir masaüstü shooter parkour oyunudur. Oyuncular, düşman dronelar ve lazerlerle dolu zorlu parkurlarda hayatta kalmaya çalışırken, düşen platformlar ve dinamik engellerle karşılaşırlar. (Prototip)"
+        },
+        "endless": {
+            "name": "Endless Survival Game",
+            "description": "Unity ve C# ile geliştirilen, mobil platformlar için tasarlanmış bir sonsuz hayatta kalma oyunudur. \"OnPipe\" tarzı oyunlardan esinlenilen bu projede, oyuncular silindir üzerindeki engellerden kaçınarak ve coinleri toplayarak ilerler. Her silindirin farklı yarıçapları ve tehlikeleri bulunur; amaç puan toplayarak can kazanmak ve en yüksek skora ulaşmaktır. (Prototip)"
+        },
+        "myhabits": {
+            "name": "MyHabits Desktop App",
+            "description": "Java ve JavaFX framework'ü kullanılarak geliştirilen bu masaüstü uygulaması, kullanıcıların günlük alışkanlıklarını takip etmelerini sağlar. Veriler yerel olarak JSON formatında güvenli bir şekilde saklanır. Takvim görünümü sayesinde ilerleme kolayca izlenebilir ve ayarlar menüsünden uygulama kişiselleştirilebilir."
+        },
+        "chatting": {
+            "name": "Chatting App",
+            "description": "Kurumlar arası iletişim için tasarlanmış, hem web hem de mobil platformlarda çalışan kapsamlı bir mesajlaşma uygulamasıdır. Backend tarafı Node.js ve Express ile, veritabanı PostgreSQL ile yapılandırılmıştır. Frontend tarafında React ve Flutter kullanılmıştır. (Bu projede Backend geliştirmesini tek başıma üstlendim ve Frontend tarafında optimizasyonlar yaptım)"
+        },
+        "habits_mobile": {
+            "name": "Habits Mobile App",
+            "description": "React Native, Node.js, Express ve MongoDB teknolojileri kullanılarak geliştirilen mobil alışkanlık takip uygulamasıdır. Kullanıcılar özel alışkanlıklar oluşturabilir, hedefler belirleyebilir ve takvim üzerinden süreçlerini detaylıca analiz edebilir. Ayrıca profil kişiselleştirme özellikleri ile kullanıcı deneyimi zenginleştirilmiştir."
+        }
+    },
+    "hireme": {
+        "title": "Benimle Çalışın",
+        "subtitle": "Projeniz için doğru adres",
+        "description": "Full stack geliştirme, mobil uygulama ve oyun geliştirme konularında deneyimliyim. Birlikte harika projeler yaratalım!",
+        "email_label": "E-posta",
+        "phone_label": "Telefon",
+        "skills_label": "Uzmanlık Alanları",
+        "first_name": "Ad",
+        "first_name_placeholder": "Adınız",
+        "name_label": "Ad Soyad",
+        "name_placeholder": "Adınız Soyadınız",
+        "email_placeholder": "ornek@email.com",
+        "last_name": "Soyad",
+        "last_name_placeholder": "Soyadınız",
+        "subject": "Konu",
+        "subject_label": "Konu",
+        "subject_placeholder": "Mesajınızın konusu",
+        "message": "Mesajınız",
+        "message_placeholder": "Projenizi veya iş teklifinizi buraya yazın...",
+        "submit": "Mesaj Gönder",
+        "sending": "Gönderiliyor...",
+        "sent": "Gönderildi!",
+        "error": "Hata oluştu"
+    },
+    "common": {
+        "rights_reserved": "Tüm hakları saklıdır"
+    }
+}

@@ -1,6 +1,7 @@
 import {useState,useEffect} from 'react';
 import {useLanguage} from '../lib/utils';
 import {FiDownload,SiGithub,SiLinkedin,SiInstagram,SiReact,SiNodedotjs,SiCplusplus,SiUnity} from '../lib/icons';
+import profileData from '../data/profile.json';
 
 function SocialLinks() {
     const {translate} = useLanguage();
@@ -10,17 +11,17 @@ function SocialLinks() {
     const socialMedia = [
         {
             name: "GitHub",
-            url: "https://github.com/jusiann",
+            url: profileData.social.github,
             Icon: SiGithub,
         },
         {
             name: "LinkedIn",
-            url: "https://www.linkedin.com/in/adil-efe-023645294/",
+            url: profileData.social.linkedin,
             Icon: SiLinkedin,
         },
         {
             name: "Instagram",
-            url: "https://www.instagram.com/adlefee/",
+            url: profileData.social.twitter,
             Icon: SiInstagram,
         },
     ];
@@ -50,7 +51,7 @@ function SocialLinks() {
 
                 {/* CV DOWNLOAD BUTTON */}
                 <a
-                    href="/cv.pdf"
+                    href={profileData.cvFile}
                     download
                     className="
                         relative

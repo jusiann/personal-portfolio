@@ -1,6 +1,7 @@
 import {useState,useRef,useEffect} from 'react';
 import {useLanguage,cn} from '../lib/utils';
 import {FiMail,FiPhone,FiUser,FiCalendar,FiBriefcase,FiMapPin,FiGlobe} from '../lib/icons';
+import profileData from '../data/profile.json';
 
 function ResumeSection() {
     const {translate} = useLanguage();
@@ -30,7 +31,7 @@ function ResumeSection() {
                             {translate('resume.about_title')}
                         </h3>
                         <p className="text-foreground/80 leading-relaxed text-lg mb-8 text-justify">
-                            {translate('resume.about_text')}
+                            {profileData.bio}
                         </p>
 
                         {/* PERSONAL INFO */}
@@ -38,7 +39,7 @@ function ResumeSection() {
                             <div className="space-y-3">
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiUser className="text-primary mt-0.5 shrink-0" />
-                                    <span className="text-foreground/80 text-sm">{translate('home.name')} {translate('home.surname')}</span>
+                                    <span className="text-foreground/80 text-sm">{profileData.name}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiCalendar className="text-primary mt-0.5 shrink-0" />
@@ -50,18 +51,18 @@ function ResumeSection() {
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiMapPin className="text-primary mt-0.5 shrink-0" />
-                                    <span className="text-foreground/80 text-sm">{translate('resume.location')}</span>
+                                    <span className="text-foreground/80 text-sm">{profileData.location}</span>
                                 </div>
                             </div>
 
                             <div className="space-y-3">
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiMail className="text-primary mt-0.5 shrink-0" />
-                                    <span className="text-foreground/80 text-sm">{translate('resume.email')}</span>
+                                    <span className="text-foreground/80 text-sm">{profileData.email}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiPhone className="text-primary mt-0.5 shrink-0" />
-                                    <span className="text-foreground/80 text-sm">{translate('resume.phone')}</span>
+                                    <span className="text-foreground/80 text-sm">{profileData.phone}</span>
                                 </div>
                                 <div className="flex items-start gap-3 p-2 pl-3 rounded-lg bg-primary/2 border border-primary/10 hover:bg-primary/4 transition-colors duration-200">
                                     <FiGlobe className="text-primary mt-0.5 shrink-0" />

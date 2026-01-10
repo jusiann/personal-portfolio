@@ -1,4 +1,5 @@
 import {useLanguage} from '../lib/utils';
+import profileData from '../data/profile.json';
 
 function Footer() {
     const {translate} = useLanguage();
@@ -7,7 +8,7 @@ function Footer() {
     return (
         <footer className="w-full py-6 mt-auto max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-2 text-center md:text-left">
             <p className="text-foreground/60 text-sm">
-                © {currentYear} {translate('home.name')} {translate('home.surname')}
+                © {currentYear} {profileData.name}
             </p>
             <p className="text-foreground/60 text-sm">
                 {translate('common.rights_reserved')}

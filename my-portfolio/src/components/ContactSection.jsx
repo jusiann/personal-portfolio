@@ -2,6 +2,7 @@ import {useState} from 'react';
 import {useLanguage} from '../lib/utils';
 import {FiMail,FiPhone,FiMapPin,FiSend,FiCheck,FiAlertCircle,FiUser,FiBookmark,SiReact,SiNodedotjs,SiUnity,SiJavascript} from '../lib/icons';
 import emailjs from '@emailjs/browser';
+import profileData from '../data/profile.json';
 
 function ContactSection() {
     const {translate} = useLanguage();
@@ -68,28 +69,28 @@ function ContactSection() {
                             {/* CONTENT */}
                             <div className="space-y-4 mb-8">
                                 <a
-                                    href="mailto:adilefe257@gmail.com"
+                                    href={`mailto:${profileData.email}`}
                                     className="flex items-center gap-4 text-foreground/80 hover:text-primary transition-colors group"
                                 >
                                     <div className="p-3 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors">
                                         <FiMail className="w-5 h-5 text-primary" />
                                     </div>
-                                    <span>adilefe257@gmail.com</span>
+                                    <span>{profileData.email}</span>
                                 </a>
                                 <a
-                                    href="tel:+905456764324"
+                                    href={`tel:${profileData.phone.replace(/\s/g, '')}`}
                                     className="flex items-center gap-4 text-foreground/80 hover:text-primary transition-colors group"
                                 >
                                     <div className="p-3 rounded-lg bg-primary/10 group-hover:bg-primary/20 transition-colors">
                                         <FiPhone className="w-5 h-5 text-primary" />
                                     </div>
-                                    <span>+90 545 676 43 24</span>
+                                    <span>{profileData.phone}</span>
                                 </a>
                                 <div className="flex items-center gap-4 text-foreground/80">
                                     <div className="p-3 rounded-lg bg-primary/10">
                                         <FiMapPin className="w-5 h-5 text-primary" />
                                     </div>
-                                    <span>{translate('resume.location')}</span>
+                                    <span>{profileData.location}</span>
                                 </div>
                             </div>
 

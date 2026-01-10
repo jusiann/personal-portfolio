@@ -7,12 +7,11 @@ export function cn(...inputs) {
 };
 
 export function useLanguage() {
-    const { language, translate, t, toggleLanguage } = useLanguageContext();
+    const { language, translate, toggleLanguage } = useLanguageContext();
 
     return {
         lang: language,
         translate,
-        t,
-        toggleLanguage,
+        toggleLanguage
     };
 };
