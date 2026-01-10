@@ -49,7 +49,7 @@ function ContactSection() {
     return (
         <div className="relative w-[90%] mx-auto min-h-[calc(100vh-8rem)] flex items-center justify-center pt-32 pb-8">
 
-            {/* HIRE ME CARD */}
+            {/* CARD */}
             <div className="flex items-center justify-center w-full max-w-6xl">
                 <div className="relative w-full bg-card/10 backdrop-blur-sm rounded-2xl border-l-4 border-primary shadow-2xl overflow-hidden transition-all duration-500 hover:scale-[1.01]">
                     <div className="grid md:grid-cols-2">

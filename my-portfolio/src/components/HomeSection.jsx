@@ -58,9 +58,9 @@ function HomeSection() {
                 <div className="absolute -inset-1 bg-linear-to-br from-primary via-primary/60 to-primary/30 rounded-full blur-md group-hover:blur-lg transition-all duration-300" />
                 <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl group-hover:scale-105 transition-transform duration-300">
                     <img
-                    src={profileData.avatar}
-                    alt={profileData.name}
-                    className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
+                        src={profileData.avatar}
+                        alt={profileData.name}
+                        className="w-full h-full object-cover filter group-hover:brightness-110 transition-all duration-300"
                     />
                 </div>
                 <div className="absolute inset-0 rounded-full shadow-[inset_0_0_20px_rgba(220,38,38,0.2)] pointer-events-none" />
