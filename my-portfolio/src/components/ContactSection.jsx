@@ -117,9 +117,6 @@ function ContactSection() {
 
                         {/* RIGHT SIDE - CONTACT FORM */}
                         <div className="p-8 md:p-12 flex flex-col justify-center">
-                            <h3 className="text-xl font-heading font-semibold text-foreground mb-6">
-                                {translate('hireme.subtitle')}
-                            </h3>
 
                             <form onSubmit={handleSubmit} className="space-y-5">
 
