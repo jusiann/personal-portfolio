@@ -1,7 +1,8 @@
 {
     "name": "Adil Efe",
     "title": "Full Stack Developer",
-    "bio": "İstanbul Rumeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Özellikle backend geliştirme ve web teknolojilerine ilgi duyuyorum. Takım çalışmasına yatkın, öğrenmeye açık ve sorumluluk sahibi biriyim. Projelerimde sürekli kendimi geliştirmeye ve yeni teknolojiler öğrenmeye çalışıyorum.",
+    "bioTr": "İstanbul Rumeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Özellikle backend geliştirme ve web teknolojilerine ilgi duyuyorum. Takım çalışmasına yatkın, öğrenmeye açık ve sorumluluk sahibi biriyim. Projelerimde sürekli kendimi geliştirmeye ve yeni teknolojiler öğrenmeye çalışıyorum.",
+    "bioEn": "I am a 3rd year Computer Engineering student at Istanbul Rumeli University. I am particularly interested in backend development and web technologies. I am team-oriented, open to learning and responsible. I constantly try to improve myself and learn new technologies in my projects.",
     "avatar": "/assets/images/profile_photo.png",
     "email": "adilefe257@gmail.com",
     "phone": "+90 545 676 43 24",

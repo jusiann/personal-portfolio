@@ -46,7 +46,7 @@ function HomeSection() {
 
             {/* DESCRIPTION */}
             <p className="text-base md:text-lg text-foreground/80 leading-relaxed mb-8 max-w-2xl text-center md:text-left">
-                {profileData.bio}
+                {lang === 'tr' ? profileData.bioTr : profileData.bioEn}
             </p>
 
             <SocialLinks />

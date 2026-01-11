@@ -11,6 +11,7 @@
     },
     "resume": {
         "about_title": "Hakkımda",
+        "bio": "İstanbul Rumeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Yazılım geliştirme konusunda tutkulu ve öğrenmeye açık bir geliştiriciyim. Özellikle backend geliştirme ve web teknolojilerine ilgi duyuyorum. Python, JavaScript ve modern web framework'leri ile çalışmayı seviyorum. Takım çalışmasına yatkın, sorumluluk sahibi ve problem çözme becerilerine sahip biriyim. Projelerimde sürekli kendimi geliştirmeye, yeni teknolojiler öğrenmeye ve en iyi pratikleri uygulamaya çalışıyorum. Kariyerim boyunca kullanıcı deneyimini önemseyen, ölçeklenebilir ve sürdürülebilir çözümler üretmeyi hedefliyorum.",
         "birth_day": "7",
         "birth_year": "2004",
         "february": "Şubat",

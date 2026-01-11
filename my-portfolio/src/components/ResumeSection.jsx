@@ -31,7 +31,7 @@ function ResumeSection() {
                             {translate('resume.about_title')}
                         </h3>
                         <p className="text-foreground/80 leading-relaxed text-lg mb-8 text-justify">
-                            {profileData.bio}
+                            {translate('resume.bio')}
                         </p>
 
                         {/* PERSONAL INFO */}
