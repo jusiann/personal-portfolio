@@ -8,6 +8,7 @@ function ProjectSection() {
     const [selectedProject,setSelectedProject] = useState(null);
     const [currentImageIndex,setCurrentImageIndex] = useState(0);
     const [activeFilter,setActiveFilter] = useState('all');
+    const [isImageZoomed,setIsImageZoomed] = useState(false);
 
     const categories = [
         {id: 'all', labelKey: 'projects.filter_all'},
@@ -34,6 +35,7 @@ function ProjectSection() {
     const closeModal = () => {
         setSelectedProject(null);
         setCurrentImageIndex(0);
+        setIsImageZoomed(false);
     };
 
     const nextImage = (event) => {
@@ -79,7 +81,7 @@ function ProjectSection() {
                 </h3>
                 <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                        {project.technologies?.map((techName,index) => {
+                        {project.technologies?.slice(0,3).map((techName,index) => {
                             const TechIcon = getSkillIcon(techName);
                             return (
                                 <div key={index} className="text-foreground/50 hover:text-primary transition-colors duration-300">
@@ -87,6 +89,11 @@ function ProjectSection() {
                                 </div>
                             );
                         })}
+                        {project.technologies?.length > 3 && (
+                            <span className="text-xs font-medium text-foreground/40">
+                                +{project.technologies.length - 3}
+                            </span>
+                        )}
                     </div>
                     {project.githubUrl && (
                         project.githubUrl === '#' ? (
@@ -134,7 +141,7 @@ function ProjectSection() {
                 </div>
 
                 {/* PROJECTS GRID */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                     {projects.map((project) => (
                         <SingleProjectCard key={project.id} project={project} />
                     ))}
@@ -168,7 +175,8 @@ function ProjectSection() {
                                 <img
                                     src={selectedProject.images[currentImageIndex]}
                                     alt={selectedProject.name}
-                                    className="w-full h-full object-contain"
+                                    onClick={() => setIsImageZoomed(true)}
+                                    className="w-full h-full object-contain cursor-zoom-in"
                                 />
 
                                 {/* IMAGE NAV */}
@@ -230,6 +238,69 @@ function ProjectSection() {
                         {/* GLOW EFFECT */}
                         <div className="absolute -inset-4 bg-primary/10 blur-3xl -z-10 opacity-50" />
                     </div>
+                </div>
+            )}
+
+            {/* FULLSCREEN IMAGE VIEWER */}
+            {selectedProject && isImageZoomed && (
+                <div
+                    className="fixed inset-0 z-200 flex items-center justify-center bg-black/95 backdrop-blur-md p-4 animate-fade-in"
+                    onClick={() => setIsImageZoomed(false)}
+                >
+                    <img
+                        src={selectedProject.images[currentImageIndex]}
+                        alt={selectedProject.name}
+                        className="max-w-full max-h-full object-contain"
+                    />
+
+                    {/* IMAGE NAV */}
+                    {selectedProject.images.length > 1 && (
+                        <>
+                            <button
+                                className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white bg-black/40 hover:bg-black/60 p-2 rounded-full transition-all"
+                                onClick={prevImage}
+                            >
+                                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                                </svg>
+                            </button>
+                            <button
+                                className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 text-white/70 hover:text-white bg-black/40 hover:bg-black/60 p-2 rounded-full transition-all"
+                                onClick={nextImage}
+                            >
+                                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+
+                            {/* INDICATORS */}
+                            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-1.5">
+                                {selectedProject.images.map((_,index) => (
+                                    <button
+                                        key={index}
+                                        onClick={(event) => {
+                                            event.stopPropagation();
+                                            setCurrentImageIndex(index);
+                                        }}
+                                        className={`w-1.5 h-1.5 rounded-full transition-all ${index === currentImageIndex
+                                            ? 'bg-primary w-4'
+                                            : 'bg-white/50 hover:bg-white/80'
+                                        }`}
+                                    />
+                                ))}
+                            </div>
+                        </>
+                    )}
+
+                    {/* CLOSE BUTTON */}
+                    <button
+                        className="absolute top-4 right-4 text-white/70 hover:text-white p-2 hover:bg-white/10 rounded-full transition-all"
+                        onClick={() => setIsImageZoomed(false)}
+                    >
+                        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
                 </div>
             )}
         </div>

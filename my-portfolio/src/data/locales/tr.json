@@ -79,6 +79,14 @@
         "habits_mobile": {
             "name": "Habits Mobile App",
             "description": "React Native, Node.js, Express ve MongoDB teknolojileri kullanılarak geliştirilen mobil alışkanlık takip uygulamasıdır. Kullanıcılar özel alışkanlıklar oluşturabilir, hedefler belirleyebilir ve takvim üzerinden süreçlerini detaylıca analiz edebilir. Ayrıca profil kişiselleştirme özellikleri ile kullanıcı deneyimi zenginleştirilmiştir."
+        },
+        "burnecafe": {
+            "name": "Burne Cafe",
+            "description": "React, Tailwind CSS, Node.js, Express ve PostgreSQL kullanılarak geliştirilen online bir kafe sipariş platformudur. Kullanıcılar kategorilere ayrılmış kahve menüsünde gezinebilir, boyut ve ekstra malzeme seçenekleriyle siparişlerini özelleştirebilir, sepetlerini yönetebilir ve ödeme sırasında indirim kuponları kullanabilir. Uygulama ayrıca güvenli JWT tabanlı kimlik doğrulama, hazırlanmadan teslimata kadar sipariş takibi ve mobil siparişler için tamamen duyarlı (responsive) bir arayüz sunar."
+        },
+        "mindwallet": {
+            "name": "Mind Wallet",
+            "description": "React Native, TypeScript, Node.js, Express ve PostgreSQL kullanılarak geliştirilen, yapay zeka destekli otonom bir finansal karar ve alışkanlık takip uygulamasıdır. Gemini ile çalışan ve LangGraph üzerinden orkestre edilen Mindy AI Hub, harcama alışkanlıklarını analiz eder, tasarruf sözleri önerir ve gereksiz harcamalar bütçe hedeflerini tehdit etmeden önce müdahale eden gerçek zamanlı bir guardrail sistemi sunar. İşlemler doğal dil ile de kaydedilebilir ve tüm finansal geçmiş Excel formatında dışa aktarılabilir."
         }
     },
     "hireme": {

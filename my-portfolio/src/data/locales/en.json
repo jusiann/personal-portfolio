@@ -79,6 +79,14 @@
         "habits_mobile": {
             "name": "Habits Mobile App",
             "description": "A mobile habit tracking application developed using React Native, Node.js, Express, and MongoDB technologies. Users can create custom habits, set goals, and analyze their processes in detail via the calendar. Additionally, the user experience is enriched with profile customization features."
+        },
+        "burnecafe": {
+            "name": "Burne Cafe",
+            "description": "An online cafe ordering platform built with React, Tailwind CSS, Node.js, Express, and PostgreSQL. Users can browse a categorized coffee menu, customize orders with size and extra options, manage their cart, and apply discount coupons at checkout. The app also features secure JWT-based authentication, order tracking from preparation to delivery, and a fully responsive interface optimized for mobile ordering."
+        },
+        "mindwallet": {
+            "name": "Mind Wallet",
+            "description": "An AI-powered autonomous financial decision and habit tracking app developed with React Native, TypeScript, Node.js, Express, and PostgreSQL. Its Mindy AI Hub, powered by Gemini and orchestrated with LangGraph, analyzes spending patterns, proposes savings pledges, and enforces a real-time guardrail that intervenes before non-essential purchases threaten the user's budget goals. Transactions can also be logged through natural language input, with the full financial history exportable to Excel."
         }
     },
     "hireme": {
