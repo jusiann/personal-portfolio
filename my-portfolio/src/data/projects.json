@@ -91,5 +91,48 @@
             "/assets/images/projects/habits_mobile_app/4.png",
             "/assets/images/projects/habits_mobile_app/5.jpg"
         ]
+    },
+    {
+        "id": 6,
+        "name": "projects.burnecafe.name",
+        "description": "projects.burnecafe.description",
+        "category": "fullstack",
+        "technologies": [
+            "SiReact",
+            "SiTailwindcss",
+            "SiNodedotjs",
+            "SiExpress",
+            "SiPostgresql"
+        ],
+        "githubUrl": "https://github.com/jusiann/burne-cafe-place",
+        "images": [
+            "/assets/images/projects/burne-cafe/1.png",
+            "/assets/images/projects/burne-cafe/2.png",
+            "/assets/images/projects/burne-cafe/3.png",
+            "/assets/images/projects/burne-cafe/4.png",
+            "/assets/images/projects/burne-cafe/5.png"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "projects.mindwallet.name",
+        "description": "projects.mindwallet.description",
+        "category": "mobile",
+        "technologies": [
+            "SiReact",
+            "SiTypescript",
+            "SiNodedotjs",
+            "SiExpress",
+            "SiPostgresql",
+            "SiGooglegemini"
+        ],
+        "githubUrl": "https://github.com/jusiann/mind-wallet-mobile",
+        "images": [
+            "/assets/images/projects/mind_wallet/1.png",
+            "/assets/images/projects/mind_wallet/2.png",
+            "/assets/images/projects/mind_wallet/3.png",
+            "/assets/images/projects/mind_wallet/4.png",
+            "/assets/images/projects/mind_wallet/5.png"
+        ]
     }
 ]
