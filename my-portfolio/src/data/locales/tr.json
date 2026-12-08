@@ -93,7 +93,7 @@
             "description": "Diş hekimleri, klinikler ve laboratuvarlar için B2B dental malzeme e-ticaret platformu. Misafirler kataloğu gezer; onaylı üyeler fiyatları görür, havale veya kartla (iyzico 3D Secure) sipariş verir ve iade süreçlerini yönetir. Next.js, TypeScript, Express ve PostgreSQL ile geliştirildi; yönetim paneli, Socket.io ile anlık sipariş bildirimleri ve Docker + Caddy üretim kurulumu var. Fiyat ve stok her zaman sunucuda hesaplanır, oturumlar kısa ömürlü JWT ile yürür, adminler için 2FA zorunludur ve hassas her işlem denetim kaydına düşer. (Private repo.)"
         },
         "resona": {
-            "name": "Resona (Staj Projesi)",
+            "name": "Resona",
             "description": "Peax stajım sırasında tek başıma geliştirdiğim, kişiselleştirilmiş bir odaklanma ve rahatlama uygulaması. Kullanıcı 4 eksenli bir pad üzerinden ruh halini seçer; uygulama bunu katmanlı ses stem'lerinden oluşan bir seansa çevirir. Keşfet kataloğu, favoriler ve son seansları tutan kütüphane ve odak/mola periyotlarını sırayla değiştiren Cycles modu var. React Native (Expo), TypeScript ve Supabase ile geliştirildi; Google ve Apple ile giriş, RevenueCat abonelikleri ve Firebase Analytics içerir. (Şirket reposu.)"
         },
         "ecomatch": {
