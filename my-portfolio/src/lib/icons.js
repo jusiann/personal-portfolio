@@ -2,7 +2,8 @@ import {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
     SiCplusplus, SiPython, SiPostgresql, SiMongodb, SiMysql, SiNodedotjs, SiExpress,
     SiGit, SiPostman, SiBlender, SiUnity, SiJsonwebtokens, SiNpm, SiJira, SiEslint,
-    SiGithub, SiLinkedin, SiInstagram, SiFlutter, SiTypescript, SiGooglegemini,
+    SiGithub, SiLinkedin, SiInstagram, SiFlutter, SiTypescript,
+    SiNextdotjs, SiNestjs, SiPrisma, SiDocker, SiExpo, SiSupabase, SiFastapi, SiFirebase,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
 import { VscVscode } from 'react-icons/vsc';
@@ -15,7 +16,8 @@ export const skillIconMap = {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
     SiCplusplus, FaJava, SiPython, SiNodedotjs, SiExpress, SiPostgresql, SiMongodb, SiMysql,
     SiGit, VscVscode, SiPostman, SiJsonwebtokens, SiNpm, SiJira, SiEslint, SiBlender, SiUnity,
-    SiFlutter, SiTypescript, SiGooglegemini
+    SiFlutter, SiTypescript,
+    SiNextdotjs, SiNestjs, SiPrisma, SiDocker, SiExpo, SiSupabase, SiFastapi, SiFirebase
 };
 
 export const socialIcons = {
@@ -43,7 +45,7 @@ export {
     SiHtml5, SiCss3, SiJavascript, SiReact, SiBootstrap, SiTailwindcss,
     SiCplusplus, SiPython, SiPostgresql, SiMongodb, SiMysql, SiNodedotjs, SiExpress,
     SiGit, SiPostman, SiBlender, SiUnity, SiJsonwebtokens, SiNpm, SiJira, SiEslint,
-    SiFlutter, SiTypescript, SiGooglegemini, FaJava, VscVscode,
+    SiFlutter, SiTypescript, FaJava, VscVscode,
     SiGithub, SiLinkedin, SiInstagram,
     FiMail, FiPhone, FiUser, FiCalendar, FiBriefcase, FiMapPin, FiGlobe, FiDownload,
     FiSend, FiCheck, FiAlertCircle, FiBookmark,
