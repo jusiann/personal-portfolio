@@ -93,7 +93,7 @@
             "description": "A B2B e-commerce platform for dentists, clinics and dental laboratories. Guests browse the catalog; approved members see prices, order by bank transfer or card (iyzico 3D Secure) and manage returns. Built with Next.js, TypeScript, Express and PostgreSQL, with an admin panel, real-time order notifications over Socket.io and a Docker + Caddy production setup. Prices and stock are always computed on the server, sessions use short-lived JWTs, admins need 2FA, and every sensitive action lands in an audit log. (Private repository.)"
         },
         "resona": {
-            "name": "Resona (Internship Project)",
+            "name": "Resona",
             "description": "A personalized focus and relaxation app I built on my own during my internship at Peax. Users pick a mood on a 4-axis pad and the app turns it into a session of layered audio stems, with an Explore catalog, a library for favorites and recent sessions, and a Cycles mode that alternates focus and break periods. Developed with React Native (Expo), TypeScript and Supabase, with Google and Apple sign-in, RevenueCat subscriptions and Firebase Analytics. (Company repository.)"
         },
         "ecomatch": {
