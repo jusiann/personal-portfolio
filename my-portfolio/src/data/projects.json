@@ -1,56 +1,125 @@
 [
     {
-        "id": 1,
-        "name": "projects.parkour.name",
-        "description": "projects.parkour.description",
-        "category": "desktop",
+        "id": 8,
+        "name": "projects.kelebek.name",
+        "description": "projects.kelebek.description",
+        "category": "fullstack",
         "technologies": [
-            "SiUnity",
-            "SiCplusplus",
-            "SiBlender"
+            "SiNextdotjs",
+            "SiTypescript",
+            "SiTailwindcss",
+            "SiExpress",
+            "SiPostgresql",
+            "SiDocker"
         ],
         "githubUrl": "#",
         "images": [
-            "/assets/images/projects/parkour_shooter_game/1.png",
-            "/assets/images/projects/parkour_shooter_game/2.png",
-            "/assets/images/projects/parkour_shooter_game/3.png",
-            "/assets/images/projects/parkour_shooter_game/4.png",
-            "/assets/images/projects/parkour_shooter_game/5.png"
+            "/assets/images/projects/kelebek_dental/1.png",
+            "/assets/images/projects/kelebek_dental/2.png",
+            "/assets/images/projects/kelebek_dental/3.png",
+            "/assets/images/projects/kelebek_dental/4.png",
+            "/assets/images/projects/kelebek_dental/5.png"
         ]
     },
     {
-        "id": 2,
-        "name": "projects.endless.name",
-        "description": "projects.endless.description",
+        "id": 9,
+        "name": "projects.resona.name",
+        "description": "projects.resona.description",
         "category": "mobile",
         "technologies": [
-            "SiUnity",
-            "SiCplusplus"
+            "SiExpo",
+            "SiTypescript",
+            "SiSupabase",
+            "SiFirebase"
         ],
         "githubUrl": "#",
         "images": [
-            "/assets/images/projects/endless_survival_game/1.png",
-            "/assets/images/projects/endless_survival_game/2.png",
-            "/assets/images/projects/endless_survival_game/3.png",
-            "/assets/images/projects/endless_survival_game/4.png",
-            "/assets/images/projects/endless_survival_game/5.png"
+            "/assets/images/projects/resona/1.png",
+            "/assets/images/projects/resona/2.png",
+            "/assets/images/projects/resona/3.png",
+            "/assets/images/projects/resona/4.png",
+            "/assets/images/projects/resona/5.png"
         ]
     },
     {
-        "id": 3,
-        "name": "projects.myhabits.name",
-        "description": "projects.myhabits.description",
-        "category": "desktop",
+        "id": 7,
+        "name": "projects.mindwallet.name",
+        "description": "projects.mindwallet.description",
+        "category": "mobile",
         "technologies": [
-            "FaJava"
+            "SiReact",
+            "SiTypescript",
+            "SiNodedotjs",
+            "SiExpress",
+            "SiPostgresql"
         ],
-        "githubUrl": "https://github.com/jusiann/ProjectMyHabits",
+        "githubUrl": "https://github.com/jusiann/mind-wallet-mobile",
         "images": [
-            "/assets/images/projects/myhabits_desktop_app/1.png",
-            "/assets/images/projects/myhabits_desktop_app/2.png",
-            "/assets/images/projects/myhabits_desktop_app/3.png",
-            "/assets/images/projects/myhabits_desktop_app/4.png",
-            "/assets/images/projects/myhabits_desktop_app/5.png"
+            "/assets/images/projects/mind_wallet/1.png",
+            "/assets/images/projects/mind_wallet/2.png",
+            "/assets/images/projects/mind_wallet/3.png",
+            "/assets/images/projects/mind_wallet/4.png",
+            "/assets/images/projects/mind_wallet/5.png"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "projects.ecomatch.name",
+        "description": "projects.ecomatch.description",
+        "category": "fullstack",
+        "technologies": [
+            "SiNestjs",
+            "SiPrisma",
+            "SiPostgresql",
+            "SiPython",
+            "SiDocker"
+        ],
+        "githubUrl": "#",
+        "images": [
+            "/assets/images/projects/ecomatch/1.png",
+            "/assets/images/projects/ecomatch/2.png",
+            "/assets/images/projects/ecomatch/3.png"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "projects.mentor.name",
+        "description": "projects.mentor.description",
+        "category": "fullstack",
+        "technologies": [
+            "SiReact",
+            "SiPython",
+            "SiFastapi",
+            "SiPostgresql"
+        ],
+        "githubUrl": "https://github.com/jusiann/ai-startup-mentor-website",
+        "images": [
+            "/assets/images/projects/ai_startup_mentor/1.png",
+            "/assets/images/projects/ai_startup_mentor/2.png",
+            "/assets/images/projects/ai_startup_mentor/3.png",
+            "/assets/images/projects/ai_startup_mentor/4.png",
+            "/assets/images/projects/ai_startup_mentor/5.png"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "projects.burnecafe.name",
+        "description": "projects.burnecafe.description",
+        "category": "fullstack",
+        "technologies": [
+            "SiReact",
+            "SiTailwindcss",
+            "SiNodedotjs",
+            "SiExpress",
+            "SiPostgresql"
+        ],
+        "githubUrl": "https://github.com/jusiann/burne-cafe-place",
+        "images": [
+            "/assets/images/projects/burne-cafe/1.png",
+            "/assets/images/projects/burne-cafe/2.png",
+            "/assets/images/projects/burne-cafe/3.png",
+            "/assets/images/projects/burne-cafe/4.png",
+            "/assets/images/projects/burne-cafe/5.png"
         ]
     },
     {
@@ -93,46 +162,57 @@
         ]
     },
     {
-        "id": 6,
-        "name": "projects.burnecafe.name",
-        "description": "projects.burnecafe.description",
-        "category": "fullstack",
+        "id": 3,
+        "name": "projects.myhabits.name",
+        "description": "projects.myhabits.description",
+        "category": "desktop",
         "technologies": [
-            "SiReact",
-            "SiTailwindcss",
-            "SiNodedotjs",
-            "SiExpress",
-            "SiPostgresql"
+            "FaJava"
         ],
-        "githubUrl": "https://github.com/jusiann/burne-cafe-place",
+        "githubUrl": "https://github.com/jusiann/ProjectMyHabits",
         "images": [
-            "/assets/images/projects/burne-cafe/1.png",
-            "/assets/images/projects/burne-cafe/2.png",
-            "/assets/images/projects/burne-cafe/3.png",
-            "/assets/images/projects/burne-cafe/4.png",
-            "/assets/images/projects/burne-cafe/5.png"
+            "/assets/images/projects/myhabits_desktop_app/1.png",
+            "/assets/images/projects/myhabits_desktop_app/2.png",
+            "/assets/images/projects/myhabits_desktop_app/3.png",
+            "/assets/images/projects/myhabits_desktop_app/4.png",
+            "/assets/images/projects/myhabits_desktop_app/5.png"
         ]
     },
     {
-        "id": 7,
-        "name": "projects.mindwallet.name",
-        "description": "projects.mindwallet.description",
+        "id": 1,
+        "name": "projects.parkour.name",
+        "description": "projects.parkour.description",
+        "category": "desktop",
+        "technologies": [
+            "SiUnity",
+            "SiCplusplus",
+            "SiBlender"
+        ],
+        "githubUrl": "#",
+        "images": [
+            "/assets/images/projects/parkour_shooter_game/1.png",
+            "/assets/images/projects/parkour_shooter_game/2.png",
+            "/assets/images/projects/parkour_shooter_game/3.png",
+            "/assets/images/projects/parkour_shooter_game/4.png",
+            "/assets/images/projects/parkour_shooter_game/5.png"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "projects.endless.name",
+        "description": "projects.endless.description",
         "category": "mobile",
         "technologies": [
-            "SiReact",
-            "SiTypescript",
-            "SiNodedotjs",
-            "SiExpress",
-            "SiPostgresql",
-            "SiGooglegemini"
+            "SiUnity",
+            "SiCplusplus"
         ],
-        "githubUrl": "https://github.com/jusiann/mind-wallet-mobile",
+        "githubUrl": "#",
         "images": [
-            "/assets/images/projects/mind_wallet/1.png",
-            "/assets/images/projects/mind_wallet/2.png",
-            "/assets/images/projects/mind_wallet/3.png",
-            "/assets/images/projects/mind_wallet/4.png",
-            "/assets/images/projects/mind_wallet/5.png"
+            "/assets/images/projects/endless_survival_game/1.png",
+            "/assets/images/projects/endless_survival_game/2.png",
+            "/assets/images/projects/endless_survival_game/3.png",
+            "/assets/images/projects/endless_survival_game/4.png",
+            "/assets/images/projects/endless_survival_game/5.png"
         ]
     }
 ]

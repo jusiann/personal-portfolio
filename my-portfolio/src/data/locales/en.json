@@ -86,7 +86,23 @@
         },
         "mindwallet": {
             "name": "Mind Wallet",
-            "description": "An AI-powered autonomous financial decision and habit tracking app developed with React Native, TypeScript, Node.js, Express, and PostgreSQL. Its Mindy AI Hub, powered by Gemini and orchestrated with LangGraph, analyzes spending patterns, proposes savings pledges, and enforces a real-time guardrail that intervenes before non-essential purchases threaten the user's budget goals. Transactions can also be logged through natural language input, with the full financial history exportable to Excel."
+            "description": "An AI-powered autonomous financial decision and habit tracking app developed with React Native, TypeScript, Node.js, Express, and PostgreSQL. Its Mindy AI Hub analyzes spending patterns, proposes savings pledges, and enforces a real-time guardrail that intervenes before non-essential purchases threaten the user's budget goals. Transactions can also be logged through natural language input, with the full financial history exportable to Excel."
+        },
+        "kelebek": {
+            "name": "Kelebek Dental",
+            "description": "A B2B e-commerce platform for dentists, clinics and dental laboratories. Guests browse the catalog; approved members see prices, order by bank transfer or card (iyzico 3D Secure) and manage returns. Built with Next.js, TypeScript, Express and PostgreSQL, with an admin panel, real-time order notifications over Socket.io and a Docker + Caddy production setup. Prices and stock are always computed on the server, sessions use short-lived JWTs, admins need 2FA, and every sensitive action lands in an audit log. (Private repository.)"
+        },
+        "resona": {
+            "name": "Resona (Internship Project)",
+            "description": "A personalized focus and relaxation app I built on my own during my internship at Peax. Users pick a mood on a 4-axis pad and the app turns it into a session of layered audio stems, with an Explore catalog, a library for favorites and recent sessions, and a Cycles mode that alternates focus and break periods. Developed with React Native (Expo), TypeScript and Supabase, with Google and Apple sign-in, RevenueCat subscriptions and Firebase Analytics. (Company repository.)"
+        },
+        "ecomatch": {
+            "name": "EcoMatch",
+            "description": "A TEKNOFEST 2026 team project (VectorMatch) that matches one facility's industrial waste with another facility's raw-material needs inside organized industrial zones. Free text is turned into 768-dimensional SBERT vectors, close candidates are found with pgvector and ranked by a deterministic 5-factor score, then a digital product passport and a CBAM report are generated. I wrote the backend with NestJS, Fastify, Prisma and PostgreSQL (pgvector, PostGIS). The screenshots are architecture diagrams, since the web client is still a placeholder. (Private repository.)"
+        },
+        "mentor": {
+            "name": "AI Startup Mentor",
+            "description": "An AI-powered startup idea evaluation platform built for the MUH 402 Innovation and Entrepreneurship course by a team of three. Users talk to an AI mentor that refines their idea with follow-up questions, then receive a report with a feasibility score, success probability, cost breakdown, market analysis and SWOT. React and Vite on the frontend, FastAPI and PostgreSQL behind it. (I was the backend developer.)"
         }
     },
     "hireme": {

@@ -86,7 +86,23 @@
         },
         "mindwallet": {
             "name": "Mind Wallet",
-            "description": "React Native, TypeScript, Node.js, Express ve PostgreSQL kullanılarak geliştirilen, yapay zeka destekli otonom bir finansal karar ve alışkanlık takip uygulamasıdır. Gemini ile çalışan ve LangGraph üzerinden orkestre edilen Mindy AI Hub, harcama alışkanlıklarını analiz eder, tasarruf sözleri önerir ve gereksiz harcamalar bütçe hedeflerini tehdit etmeden önce müdahale eden gerçek zamanlı bir guardrail sistemi sunar. İşlemler doğal dil ile de kaydedilebilir ve tüm finansal geçmiş Excel formatında dışa aktarılabilir."
+            "description": "React Native, TypeScript, Node.js, Express ve PostgreSQL kullanılarak geliştirilen, yapay zeka destekli otonom bir finansal karar ve alışkanlık takip uygulamasıdır. Mindy AI Hub, harcama alışkanlıklarını analiz eder, tasarruf sözleri önerir ve gereksiz harcamalar bütçe hedeflerini tehdit etmeden önce müdahale eden gerçek zamanlı bir guardrail sistemi sunar. İşlemler doğal dil ile de kaydedilebilir ve tüm finansal geçmiş Excel formatında dışa aktarılabilir."
+        },
+        "kelebek": {
+            "name": "Kelebek Dental",
+            "description": "Diş hekimleri, klinikler ve laboratuvarlar için B2B dental malzeme e-ticaret platformu. Misafirler kataloğu gezer; onaylı üyeler fiyatları görür, havale veya kartla (iyzico 3D Secure) sipariş verir ve iade süreçlerini yönetir. Next.js, TypeScript, Express ve PostgreSQL ile geliştirildi; yönetim paneli, Socket.io ile anlık sipariş bildirimleri ve Docker + Caddy üretim kurulumu var. Fiyat ve stok her zaman sunucuda hesaplanır, oturumlar kısa ömürlü JWT ile yürür, adminler için 2FA zorunludur ve hassas her işlem denetim kaydına düşer. (Private repo.)"
+        },
+        "resona": {
+            "name": "Resona (Staj Projesi)",
+            "description": "Peax stajım sırasında tek başıma geliştirdiğim, kişiselleştirilmiş bir odaklanma ve rahatlama uygulaması. Kullanıcı 4 eksenli bir pad üzerinden ruh halini seçer; uygulama bunu katmanlı ses stem'lerinden oluşan bir seansa çevirir. Keşfet kataloğu, favoriler ve son seansları tutan kütüphane ve odak/mola periyotlarını sırayla değiştiren Cycles modu var. React Native (Expo), TypeScript ve Supabase ile geliştirildi; Google ve Apple ile giriş, RevenueCat abonelikleri ve Firebase Analytics içerir. (Şirket reposu.)"
+        },
+        "ecomatch": {
+            "name": "EcoMatch",
+            "description": "TEKNOFEST 2026 takım projesi (VectorMatch): organize sanayi bölgelerinde bir tesisin atığını başka bir tesisin hammadde ihtiyacıyla eşleştirir. Serbest metin 768 boyutlu SBERT vektörüne çevrilir, yakın adaylar pgvector ile bulunur ve deterministik 5 faktörlü skorla sıralanır; ardından dijital ürün pasaportu ve CBAM raporu üretilir. Backend'i NestJS, Fastify, Prisma ve PostgreSQL (pgvector, PostGIS) ile ben yazdım. Web istemcisi henüz yer tutucu olduğu için görseller mimari diyagramlarıdır. (Private repo.)"
+        },
+        "mentor": {
+            "name": "AI Startup Mentor",
+            "description": "MUH 402 Mühendislikte İnovasyon ve Girişimcilik dersi için üç kişilik ekiple geliştirilen, yapay zeka destekli girişim fikri değerlendirme platformu. Kullanıcı bir AI mentorla konuşur, mentor fikri soru-cevapla olgunlaştırır; sonunda fizibilite puanı, başarı olasılığı, maliyet kırılımı, pazar analizi ve SWOT içeren bir rapor çıkar. Ön yüz React + Vite; arkada FastAPI ve PostgreSQL var. (Projede backend geliştiriciydim.)"
         }
     },
     "hireme": {
